@@ -7,7 +7,7 @@ description: 对比 xAI 最新 Grok 套餐的月付与年付价格、共享周�
 summary: 新用户按实际用量选择 Plus、Premium、Super 或 Ultra。SuperGrok 老用户在同价且需要 Cursor 或 X Premium+ 时可优先考虑 Premium；依赖旧优惠、第三方模型额度或 Heavy 专属权益的人，应先核对再迁移。
 category: AI 订阅对比
 pubDate: 2026-10-13
-updatedDate: 2026-10-15
+updatedDate: 2026-12-16
 author: Mark
 service: Grok
 tags:
@@ -25,9 +25,9 @@ draft: false
 
 **现有 SuperGrok 和 SuperGrok Heavy 用户目前可以保留原订阅，无需立即迁移。** 新用户则从 Free、Plus、Premium、Super 和 Ultra 中选择。是否迁移，主要看新增权益是否有用、总费用是否合适，以及原有功能和额度能否满足工作需要。
 
-xAI 于 **2026 年 10 月 12 日**推出 [The X Subscription](https://x.ai/news/x-subscription)，将 Grok、Grok Bot、Cursor 和 X 权益纳入统一订阅。
+xAI 于 **2026 年 10 月 12 日**推出 [The X Subscription](https://x.ai/news/x-subscription)，将 Grok、Grok Bot、Cursor 和 X 权益纳入统一订阅。如果只用 Grok 聊天，Plus 月付 `$8`（年付 `$80`）；想使用 Grok Bot，个人套餐中最低包含 Bot 的是 Premium，月付 `$30`（年付一次扣 `$300`，折合每月 `$25`），比 Plus 每月多 `$22`，周额度是 Plus 的 4 倍，但 Bot 与 Grok 聊天共用这份额度，Cursor 里的第三方模型则从首次调用起另计额外点数。已有 SuperGrok 或 Heavy 的读者可先看第 4 节，确认保留旧套餐和主动迁移的区别。
 
-**数据核对日期：2026-10-15。美元价格为官方标价，仅供参考，未含适用税费；实际价格、促销及购买入口以账户结账页为准。** 迁移入口正在逐步开放，暂未出现入口不影响旧订阅继续使用。
+**数据核对说明**：美元标价核对日期为 **2026-12-03**，迁移规则核对日期为 **2026-10-15**。文中美元价格均为官方标价，**仅供参考**，未含适用税费；地区差异、促销及购买入口以账户结账页为准。迁移入口正在逐步开放，暂未出现入口不影响旧订阅继续使用。
 
 ## 1. 新套餐包含什么
 
@@ -136,7 +136,7 @@ Reddit 的 [Grok Bot 套餐讨论](https://www.reddit.com/r/GrokBot/comments/1x4
 | 每天编程或运行自动化，低档额度经常不足 | Super | 已确认需要更高周额度 |
 | 持续高强度使用，Super 也不够 | Ultra | 能明确说明为何需要 $200/月的档位 |
 
-偶尔超额可比较充值成本；每周都用到上限，再考虑升级。确认长期用量后再决定年付。
+判断是否升级，先看额外费用来自哪里。比如你订的是 Plus，一个月另花了 25 美元调用 Cursor 里的第三方模型。升到 Premium 虽然只多 22 美元，但第三方调用仍要另付；用量相同时，月支出会从 33 美元变成 55 美元。若花的是 Grok 周额度用完后的充值费，才值得拿这笔钱和升级差价比较。即使月总用量相同，集中在一周运行的任务也更容易碰到周上限。
 
 ### 7.2 SuperGrok 转 Premium：同价且需要新增权益时可考虑
 

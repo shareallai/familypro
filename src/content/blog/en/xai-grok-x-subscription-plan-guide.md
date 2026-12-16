@@ -7,7 +7,7 @@ description: "Compare new Grok prices, shared weekly usage and migration rules, 
 summary: "Compare the shared allowance and total bill, not just the tier name. Existing users can keep their plan; migration needs extra care when third-party models or Heavy benefits matter."
 category: "AI Subscription Comparisons"
 pubDate: "2026-10-13"
-updatedDate: 2026-10-15
+updatedDate: 2026-12-16
 author: "Mark"
 service: "Grok"
 tags: ["Grok", "xAI", "The X Subscription", "SuperGrok", "Cursor"]
@@ -15,9 +15,9 @@ relatedTranslationKeys: ["grok-plan-guide", "grok-build-guide"]
 draft: false
 ---
 
-**Existing SuperGrok and SuperGrok Heavy subscribers can currently keep their plans.** New customers choose Free, Plus, Premium, Super or Ultra. Whether to switch depends on the features you need, the total bill and the allowance your work requires.
+**Existing SuperGrok and SuperGrok Heavy subscribers can keep their current plans for now.** New customers choose among Free, Plus, Premium, Super, and Ultra. For most people comparing entry paid tiers, Plus ($8/month, or $80/year) covers lighter chat use, while Premium ($30/month, or $300/year) adds $22 per month for four times the weekly allowance plus access to Grok Bot—whose tasks draw from the same weekly pool as Grok chats. Section 4 explains what changes if you combine existing accounts, and section 5 covers charges and refunds.
 
-xAI [announced The X Subscription](https://x.ai/news/x-subscription) on **October 12, 2026**. **Facts checked: 2026-10-15. USD list prices are for reference only, exclude applicable taxes and may differ by region or offer. Check your account checkout.** Switching is rolling out to eligible accounts.
+xAI [announced The X Subscription](https://x.ai/news/x-subscription) on **October 12, 2026**. **USD list prices across all tiers below were checked December 3, 2026, and migration details were checked October 15, 2026.** Prices are **for reference only**, exclude applicable taxes, and may vary by region or offer—check your account checkout before paying. Switching is rolling out to eligible accounts.
 
 ## 1. What the unified subscription includes
 
@@ -102,7 +102,9 @@ In a [Heavy-versus-Ultra thread](https://www.reddit.com/r/GrokAiDiscussion/comme
 
 ### 7.1 New customers
 
-Start with Free for occasional use or Plus for light AI work and X creator benefits without Grok Bot. Premium is a reasonable monthly starting point for regular Grok and coding use. Consider Super when the lower allowance repeatedly runs out, and Ultra when sustained workloads justify $200/month. These are editorial recommendations, not guaranteed task counts. Observe normal weekly usage before choosing annual billing.
+Use Free for occasional questions and try Plus if you need more chat capacity. For a recurring overage, look at what used the credits before upgrading. Suppose your Plus bill includes $25 of third-party model calls in Cursor. Your monthly total is $33 before tax. With the same calls on Premium, it would be $55 because those calls still use separate credits.
+
+If Grok itself exhausts your weekly pool, compare the top-ups you typically buy with the $22 monthly upgrade. Premium also makes sense if a job requires Grok Bot. Check a busy week as well as a quiet one before committing to annual billing.
 
 ### 7.2 SuperGrok to Premium
 

@@ -2,12 +2,12 @@
 locale: de
 translationKey: chatgpt-go-plus-pro-codex-api-guide
 title: "ChatGPT Go, Plus, Pro: Codex und API-Abrechnung klar erklärt"
-headline: Was unterscheidet ChatGPT Go, Plus und Pro? Codex und API im Überblick
-description: "ChatGPT Go, Plus und Pro im Vergleich: GPT-6.1 Sol, Astra, Luna, Codex und separate API-Kosten. Preise und Modelle geprüft am 14. Oktober 2026."
-summary: "Wähle den Tarif nach deinen Aufgaben und erfahre, welche neuen Modelle in Work/Codex verfügbar sind und wann API-Kosten separat anfallen."
+headline: "ChatGPT Go, Plus und Pro: Codex-Limits, Pro API-Credits und Abrechnung"
+description: "ChatGPT Go, Plus und Pro im Vergleich: GPT-6.3 Astra, 6.2 Sol, Luna, Codex, Ultrafast und Pro API-Credits. Stand: 16. Dezember 2026."
+summary: "Ordne Go, Plus und die drei Pro-Stufen deinem echten Arbeitsalltag zu – inklusive aktueller GPT-6-Modelle, Ultrafast-Regeln und monatlicher Pro-API-Credits."
 category: KI-Abo-Vergleiche
 pubDate: 2026-03-31
-updatedDate: 2026-10-14
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -16,8 +16,10 @@ tags:
   - ChatGPT Pro
   - Codex
   - OpenAI API
+  - GPT-6.3 Astra
   - KI Abonnement
 relatedTranslationKeys:
+  - gpt-6-3-astra-gpt-6-2-sol-guide
   - google-ai-plan-guide
   - grok-plan-guide
   - codex-claude-cursor-instructions-guide
@@ -29,79 +31,88 @@ topOffer:
 draft: false
 ---
 
-Ob ChatGPT Go, Plus oder Pro passt, hängt zuerst vom Einsatz ab: Gespräche in Chat, Aufgaben mit einem Agenten in Code und Dokumenten oder die Integration in ein eigenes Produkt. Modellzugang und Abrechnung unterscheiden sich je nach Weg.
+Ob ChatGPT Go, Plus oder Pro sinnvoll ist, hängt zuerst davon ab, wo du arbeitest: im normalen Chat, mit einem Agenten in Work/Codex oder direkt über die OpenAI API in eigenen Produkten. Modellzugang, Limits und Abrechnung folgen je nach Weg eigenen Regeln.
 
-Tarife, Modelle und API-Preise wurden am **2026-10-14** geprüft. USD-Preise dienen **nur zur Orientierung**; Checkout, regionale Steuern und Rechnung sind maßgeblich. Verfügbarkeit hängt auch von Einführung, Client und Workspace-Einstellungen ab.
+Tarife, Modellzugang und API-Preise wurden am **2026-12-16** geprüft. Alle USD-Beträge dienen **nur zur Orientierung**; maßgeblich bleiben Checkout, regionale Steuern und deine Rechnung. Einzelne Modelle und Geschwindigkeitsmodi hängen zudem von Client-Version, Rollout und Workspace-Einstellungen ab.
 
-## 1. Go, Plus und Pro: Preise und Auswahl
+## 1. Go, Plus und Pro: Preise und Unterschiede der drei Pro-Stufen
 
-Die [offizielle Work/Codex-Preisseite](https://learn.chatgpt.com/docs/pricing) nennt diese persönlichen Tarife. Die Empfehlungen garantieren keine feste Zahl an Aufgaben.
+Die [offizielle Work/Codex-Preisseite](https://learn.chatgpt.com/docs/pricing) führt folgende persönliche Tarife auf. Die Empfehlungen rechts sind Ausgangspunkte, keine feste Aufgaben-Garantie.
 
-| Tarif | Monatspreis zur Orientierung, USD | Wann er sinnvoll sein kann |
+| Tarif | Monatlicher Richtpreis (USD) | Wann der Tarif passt |
 | --- | --- | --- |
-| Free | $0 | Kleine Aufgaben zunächst ausprobieren |
-| Go | $8 | Kleines Budget und leichte Codex-Aufgaben |
-| Plus | $20 | Regelmäßige Agentenarbeit mit Code und Dokumenten |
-| Pro | $100 / $200 / $500 | Wiederholt erreichte Limits oder ein konkreter Bedarf an höherer Geschwindigkeit |
+| Free | $0 | Leichter Einstieg, um zu prüfen, ob die freien Limits reichen |
+| Go | $8 | Kleines Budget mit höherem Chat-Kontingent und leichtem Codex-Einsatz |
+| Plus | $20 | Produktiver Alltag mit Work, Codex und aktuellen GPT-6-Flaggschiffen |
+| Pro 100 | $100 | Intensive Agent-Nutzung mit höherem Wochenkontingent (ohne 5-Stunden-Limit in Work/Codex), ohne Ultrafast |
+| Pro 200 | $200 | Größeres Wochenkontingent plus Ultrafast für GPT-6.2 Sol (Work und Codex) |
+| Pro 500 | $500 | Maximales Wochenkontingent plus Ultrafast für mehrere Spitzenmodelle |
 
-Pro umfasst inzwischen drei Stufen. Die alte Aussage, es gebe nur zwei Tarife mit identischen Funktionen, reicht nicht mehr: **Ultrafast-Zugang** wird für Pro $500 aufgeführt, abhängig von Modell und Client. Vergleiche aktuelle Angebotsdetails und Kontolimits, statt die früheren 5x/20x als allgemeine Aufgaben-Multiplikatoren zu verwenden.
+Die drei Pro-Stufen unterscheiden sich nicht nur beim Volumen. **Pro 100 enthält kein Ultrafast**, und auch zugekaufte ChatGPT-Credits schalten es dort nicht frei. **Pro 200** aktiviert Ultrafast für GPT-6.2 Sol in Work und Codex, während **Pro 500** Ultrafast auf weitere Modelle ausweitet (unter anderem GPT-6.2 Sol, GPT-6.2 Astra, GPT-6 Astra und GPT-6.1 Sol; GPT-6.3 Astra nutzt stattdessen den Fast-Modus). Da Ultrafast das Wochenkontingent je nach Modell mit dem 3- bis 8-Fachen belastet, erkaufst du Tempo immer mit schnellerem Verbrauch.
 
-Für gewöhnliche Gespräche prüfst du die Modelle und Werkzeuge direkt in Chat. Die Work/Codex-Berechtigungen beschreiben nicht dessen Modellauswahl.
+Wenn du fast ausschließlich normal chattest, prüfe die Modellauswahl direkt im Chat-Fenster – Work/Codex-Berechtigungen sind nicht deckungsgleich mit dem regulären Chat.
 
-## 2. Neue Modelle: GPT-6.1 Sol, GPT-6 Astra und GPT-6 Luna
+## 2. Aktuelle Modelle: GPT-6.3 Astra, 6.2 Sol, 6.1 Terra und Luna
 
-GPT-5.4 ist kein passendes Hauptbeispiel mehr für neue Modelle. Die [aktuelle Modelldokumentation](https://learn.chatgpt.com/docs/models) unterscheidet folgende Einsatzbereiche:
+Nach den Releases von November und Dezember 2026 stützt sich die [aktuelle Modelldokumentation](https://learn.chatgpt.com/docs/models) auf vier GPT-6-Stufen statt auf GPT-6.1 Sol oder das frühe GPT-6 Astra:
 
-| Modell | Geeignete Aufgaben | Einstieg |
+| Modell | Typische Aufgaben | Praktischer Einstieg |
 | --- | --- | --- |
-| GPT-6.1 Sol | Mehrstufige Arbeit mit Code, Apps und Dokumenten | Für regelmäßig anfallende komplexe Aufgaben zuerst testen |
-| GPT-6 Astra | Anspruchsvolle Abläufe mit anhaltendem Denk- und Urteilsbedarf | Wenn die Schwierigkeit den höheren Verbrauch rechtfertigt |
-| GPT-6 Luna | Zusammenfassungen, Extraktion, Klassifikation und begrenzte Codeänderungen | Für klare, wiederkehrende Aufgaben bei kleinerem Budget |
+| GPT-6.3 Astra | Anspruchsvolles Reasoning, große Refactorings, Forschung, native Audio-/Videoanalyse und lange autonome Läufe | Nutzen, wenn Komplexität oder Persistent Mode den höheren Verbrauch rechtfertigen |
+| GPT-6.2 Sol | Tägliches Coding, Bugfixes, Dokumente und reguläre Multi-Step-Agenten | Standardwahl in Plus und Pro, bevor man zu Astra wechselt |
+| GPT-6.1 Terra | Visuelles Reasoning, Dashboards, technische Zeichnungen und UI-/Formular-Automation | Stark für bildlastige API-Workflows zum halben Sol-Preis |
+| GPT-6 Luna | Zusammenfassungen, Extraktion, Klassifikation und klar umrissene Edits | Erste Wahl für wiederholbare oder budgetsensible Aufgaben |
 
-In ChatGPT sind **GPT-6.1 Sol, GPT-6 Sol und GPT-6 Luna in Work/Codex verfügbar, nicht im gewöhnlichen Chat**. Der Start von GPT-6.1 Sol umfasst Plus, Pro, Business, Enterprise und Edu; Free/Go sind zum Start ausgeschlossen. Bei Enterprise/Edu kann eine Freigabe durch Administratoren nötig sein. Entscheidend ist die Verfügbarkeit in deinem Konto und Client.
+In ChatGPT setzen Free und Go weiterhin auf **GPT-6 Luna**. Plus, Pro, Business und Enterprise erhalten in Work und Codex Zugang zu **GPT-6.3 Astra** und **GPT-6.2 Sol** – dabei stellt OpenAI für Plus/Pro/Business rund das **3-Fache** des früheren GPT-6.2-Astra-Kontingents für GPT-6.3 Astra bereit.
 
-OpenAI hat die Einstellung von GPT-5.5 in ChatGPT, Work und Codex für den **14. Oktober 2026** angekündigt. Die API ist davon nicht betroffen. Ersetze gespeicherte Vorgaben, Skripte oder geplante Aufgaben, die dieses Modell auswählen, durch ein verfügbares Modell; leite daraus kein gleichzeitiges API-Ende ab.
+## 3. Codex-Zugang und gemeinsames Wochenkontingent
 
-## 3. Ist Codex enthalten, und wie funktionieren die Limits?
+Codex – der Coding-Agent zum Lesen, Ändern und Ausführen von Code – steht inzwischen für Free, Go, Plus und Pro im Tarifüberblick, allerdings mit unterschiedlichem Umfang: Free und Go bleiben auf GPT-6 Luna in freigegebenen Oberflächen beschränkt, während Plus und Pro Web, Desktop, CLI und IDE-Erweiterungen mit GPT-6.2 Sol und GPT-6.3 Astra öffnen.
 
-Codex kann Code verstehen, ändern und ausführen. Die offizielle Preisseite führt nun auch Free und Go auf, statt deren Zugang nur als befristete Aktion zu beschreiben. **Free/Go erhalten GPT-6 Luna in der Desktop-App, abhängig vom Rollout**; Plus bietet weitere Zugänge wie Web, CLI und IDE-Erweiterung.
+Work und Codex teilen sich ein gemeinsames Kontingent. Modellstufe, Kontextgröße, Reasoning Effort (`low` bis `max`), Tool-Aufrufe sowie der **Persistent Mode** von GPT-6.3 Astra (autonome Läufe bis zu 24 Stunden) treiben den Verbrauch deutlich stärker als einfache Rückfragen.
 
-Work und Codex teilen sich das Nutzungskontingent. Modell, Kontext, Denkaufwand und Werkzeuge beeinflussen den Verbrauch. Eine Nachricht entspricht deshalb keiner festen Arbeitsmenge. Alte Chat-Nachrichtenlimits lassen sich weder in Codex-Aufgaben umrechnen noch mit API-Tokenpreisen vorhersagen.
+Prüfe deinen Reststand und den Reset-Zeitpunkt auf der Usage-Seite im Konto. Bei erreichtem Limit lassen sich in Plus und Pro zusätzliche ChatGPT-Credits nachkaufen – diese gelten nur im Abo-Bereich und bleiben vom API-Guthaben getrennt.
 
-Prüfe unter Usage das verbleibende Kontingent und die Rücksetzzeiten. Plus/Pro können bei erreichten Limits ChatGPT-Credits nachkaufen; diese sind vom API-Guthaben getrennt. Probiere Luna für klar begrenzte Aufgaben und Sol oder Astra für schwierigere Arbeit, bevor du einen höheren Tarif wählst.
+## 4. Separate API-Abrechnung, Pro-API-Credits und aktuelle Preise
 
-## 4. Separate API-Abrechnung und neue Modellpreise
+Aufrufe per API-Key in Apps, Skripten oder Backends laufen weiter über die separate OpenAI-API-Abrechnung. Codex mit ChatGPT-Login verbraucht dein Abo-Kontingent; Codex mit API-Key belastet deine API-Rechnung.
 
-API-Key-Aufrufe aus Produkten, Skripten oder Diensten werden über die API abgerechnet. Ein ChatGPT-Abo schenkt keine automatischen API-Credits und verrechnet keine API-Kosten. Codex mit ChatGPT-Anmeldung nutzt das Abo-Kontingent; mit API-Key wird die API belastet.
+Eine wichtige Neuerung: Berechtigte **ChatGPT-Pro- und Business-Kunden** können jetzt **monatliche OpenAI-API-Credits** beanspruchen:
 
-Die folgenden **Standard-Textpreise für kurzen Kontext wurden am 2026-10-14 geprüft**. Alle Angaben in USD pro Million Tokens, nur zur Orientierung.
+- **Volle Monatshöhe bei Pro**: Pro 100 erhält `$100/Monat`, Pro 200 `$200/Monat` und Pro 500 `$500/Monat` (Business bündelt bezahlte Plätze bis maximal `$500/Workspace/Monat`). **Plus und Go enthalten keine monatlichen API-Credits.**
+- **Manuelle Aktivierung und Bedingungen**: Das bezahlte Abo muss mindestens **7 Tage** aktiv sein, dieselbe E-Mail-Adresse muss Abo und API-Organisation besitzen, und die Gutschrift muss in den ChatGPT-Abrechnungseinstellungen manuell verknüpft werden. Die erste Gutschrift erfolgt anteilig für den laufenden Zyklus.
+- **Verfall und Ausnahmen**: Ungenutzte Credits verfallen am Ende jedes Abrechnungszeitraums. Sie gelten für reguläre API-Endpunkte (Responses, Agents, Realtime, Images usw.), **decken aber kein Codex über API-Keys ab** und erhöhen nicht das persönliche ChatGPT-Limit.
 
-| API-Modell-ID | Eingabe | Gecachte Eingabe | Cache-Schreibvorgänge | Ausgabe |
-| --- | --- | --- | --- | --- |
-| `gpt-6.1-sol` | $2.00 | $0.10 | $2.50 | $10.00 |
-| `gpt-6-astra` | $10.00 | $1.00 | $12.50 | $50.00 |
+Die folgenden **Standard-Kurztextpreise (bis 272K Input-Tokens) wurden am 2026-12-16 geprüft** und gelten pro Million Tokens in USD zur Orientierung:
+
+| API-Modell-ID | Input | Cached Input | 30-Min-Cache-Write | Output |
+| --- | ---: | ---: | ---: | ---: |
+| `gpt-6.3-astra` | $8.00 | $0.40 | $10.00 | $40.00 |
+| `gpt-6.2-sol` | $2.00 | $0.10 | $2.50 | $10.00 |
+| `gpt-6.1-terra` | $1.00 | $0.05 | $1.25 | $5.00 |
 | `gpt-6-luna` | $0.10 | $0.01 | $0.125 | $0.50 |
 
-Eine Million ungecachte Eingabe-Tokens und 200.000 Ausgabe-Tokens mit Sol kosten hier **$4**, ohne Cache-Schreibvorgänge, Werkzeuge und weitere Gebühren. Für langen Kontext gelten andere Preise; auch Batch, Flex, Fast und Ultrafast können die Abrechnung verändern. Kalkuliere mit der [aktuellen API-Preisliste](https://developers.openai.com/api/docs/pricing), nicht nur mit dieser Tabelle.
+Bei einer Million ungecachter Input-Tokens und 200.000 Output-Tokens ergeben sich ohne Cache-Writes und Tools **$4** für `gpt-6.2-sol` und **$16** für `gpt-6.3-astra`. Ab 272K Input-Tokens gilt der Long-Context-Tarif für die gesamte Anfrage (2× Input/Cache, 1,5× Output). Fast kostet 2×, Batch 50%, und Hintergrundfenster der Responses API senken berechtigte Jobs um 30% (2 Stunden) bzw. 40% (8 Stunden). Kalkuliere produktive Budgets direkt mit der [aktuellen API-Preisseite](https://developers.openai.com/api/docs/pricing).
 
-## 5. Können Drittanbieter-Apps das Plus/Pro-Kontingent nutzen?
+## 5. Dürfen Drittanbieter-Apps dein Plus- oder Pro-Kontingent nutzen?
 
-Ja, sofern App und Konto dafür geeignet sind. Über [Sign in with ChatGPT](https://learn.chatgpt.com/docs/sign-in-with-chatgpt) können berechtigte Plus/Pro-Nutzer unterstützten Apps erlauben, vorhandenes Work/Codex-Kontingent zu verbrauchen. **Anmeldung und Freigabe des Kontingents sind getrennte Berechtigungen**. Ein ChatGPT-Login allein sagt nichts über die Bezahlung der Aufrufe aus.
+Ja, sofern die App es unterstützt und dein Konto berechtigt ist. Über [Sign in with ChatGPT](https://learn.chatgpt.com/docs/sign-in-with-chatgpt) können berechtigte Plus- und Pro-Nutzer einer App erlauben, das bestehende Work/Codex-Kontingent mitzunutzen. **Anmeldung und Kontingentfreigabe sind zwei getrennte Berechtigungen** – ein Login-Button allein bedeutet nicht, dass dein Abo die Nutzung bezahlt.
 
-Dadurch entsteht weder zusätzliches Kontingent noch ein allgemein nutzbarer API-Key. Die App kann eigene Gebühren verlangen. Prüfe für deine Integration, ob dieser Weg unterstützt wird; normale API-Key-Aufrufe bleiben separat abgerechnet.
+Dabei entsteht kein zusätzliches Kontingent und kein allgemeiner API-Key; eigene App-Gebühren können trotzdem anfallen. Für eigene Integrationen bleibt in der Regel die reguläre API-Key-Abrechnung der Standardweg.
 
-## 6. Entscheide anhand deiner tatsächlichen Aufgaben
+## 6. Entscheidung nach deinem echten Workflow
 
-Für leichte Nutzung kannst du mit Free oder Go beginnen. Bei regelmäßig komplexen Work/Codex-Aufgaben prüfe Plus und die Verfügbarkeit von GPT-6.1 Sol. Vergleiche die drei Pro-Stufen, wenn Limits häufig stören oder du einen unterstützten Ultrafast-Modus brauchst.
+Für gelegentliche Nutzung reichen Free oder Go. Wer regelmäßig mit Work, Codex, GPT-6.2 Sol und GPT-6.3 Astra arbeitet, fährt mit **Plus ($20/Monat)** als Einstieg am vernünftigsten. Pro 100, 200 oder 500 lohnen sich erst, wenn dich Wochenlimits dauerhaft bremsen, du Ultrafast auf Pro 200/500 brauchst oder dein laufender API-Verbrauch die monatlichen Pro-API-Credits tatsächlich ausschöpft.
 
-Für Produktintegrationen kalkulierst du die API separat: Luna für klare Stapelaufgaben testen, Sol für komplexere Arbeit und Astra bei entsprechend hoher Schwierigkeit. Bei Drittanbieter-Angeboten prüfe Tarif, Kontonutzung, Codex-Zugang und Support. Ein günstiger Preis belegt keine offiziellen Pro-Leistungen oder Zugriff auf jedes Modell.
+Achte bei Drittanbieter-Angeboten genau auf die konkrete Tarifstufe, Kontoteilung, Codex-Zugang und darauf, ob eine API-Credit-Verknüpfung möglich ist. Ein niedriger Preis allein belegt weder offizielle Pro-Vorteile noch vollen Modellzugang.
 
 ## References
 
 - [ChatGPT Work and Codex pricing](https://learn.chatgpt.com/docs/pricing)
 - [Models and availability in Work and Codex](https://learn.chatgpt.com/docs/models)
-- [GPT-6.1 Sol API model](https://developers.openai.com/api/docs/models/gpt-6.1-sol)
-- [GPT-6 Astra API model](https://developers.openai.com/api/docs/models/gpt-6-astra)
+- [GPT-6.3 Astra API model](https://developers.openai.com/api/docs/models/gpt-6.3-astra)
+- [GPT-6.2 Sol API model](https://developers.openai.com/api/docs/models/gpt-6.2-sol)
+- [GPT-6.1 Terra API model](https://developers.openai.com/api/docs/models/gpt-6.1-terra)
 - [GPT-6 Luna API model](https://developers.openai.com/api/docs/models/gpt-6-luna)
 - [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
 - [Sign in with ChatGPT](https://learn.chatgpt.com/docs/sign-in-with-chatgpt)

@@ -3,11 +3,11 @@ locale: zh
 translationKey: gpt-6-astra-guide
 title: GPT-6 Astra 模型完整指南：性能提升、API 价格、适用场景与升级建议
 headline: GPT-6 Astra 到底强在哪？性能、价格与选型一次讲清
-description: 截至 2026 年 9 月 4 日，依据 OpenAI 官方资料解析 GPT-6 Astra 的性能、API 价格与上下文，比较其与 GPT-5.6 Sol 在编程、电脑操作和复杂任务中的表现，帮助普通用户与开发者判断是否值得升级。
+description: 截至 2026-09-04，解析初版 GPT-6 Astra 性能、API 价格与上下文，对比 GPT-5.6 Sol 在编程与电脑操作中的表现，附 GPT-6.3 迭代入口。
 summary: GPT-6 Astra 的关键变化不是普通问答突然强了数倍，而是更能完成跨工具、长链路的复杂工作。本文从能力、成本与使用场景解释谁该升级、谁应继续用 GPT-5.6。
 category: AI 模型对比
 pubDate: 2026-09-04
-updatedDate: 2026-09-04
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -19,6 +19,7 @@ tags:
   - OpenAI API
   - AI 模型选型
 relatedTranslationKeys:
+  - gpt-6-3-astra-gpt-6-2-sol-guide
   - gpt-5-6-sol-terra-luna-guide
   - chatgpt-go-plus-pro-codex-api-guide
   - codex-claude-cursor-instructions-guide
@@ -33,6 +34,8 @@ draft: false
 GPT-6 Astra 发布后，最容易产生的误会是：API 单价达到 GPT-5.6 Sol 的 2.5 倍，智能程度是不是也提高了 2.5 倍？答案是否定的。Astra 的优势并没有平均落在每一次问答上，而是集中在复杂 Agent、真实软件环境操作、长链路编程、超长上下文和专业工作流。
 
 如果你只是写文章、总结资料、解释一段代码，未必会感到“换代式碾压”；如果你需要模型读完整个大型仓库、操作终端和浏览器、反复测试并把几十步任务做完，差距就更容易出现。文中规格、价格和发布状态核对日期为 **2026-09-04**；涉及的 API 价格均为每 100 万 tokens 的美元标价，**仅供参考，实际以 OpenAI 官方模型页和账单页为准**。
+
+> **2026-12-16 迭代提示**：本文保留初版 `GPT-6 Astra`（首发价 `$10 / $50`）与 `GPT-5.6 Sol` 的对比记录。如果你正在评估 OpenAI 2026 年底的新旗舰 **GPT-6.3 Astra**（降价至 `$8 / $40`、新增原生音视频与最长 24 小时 Persistent Mode）以及 **GPT-6.2 Sol**、**GPT-6.1 Terra** 与 **GPT-6 Luna**，请直接阅读更新版 [GPT-6.3 Astra 与 6.2 Sol 选型指南](/zh/blog/gpt-6-3-astra-gpt-6-2-sol-guide/)。
 
 ## 1. GPT-6 Astra 是什么，什么时候能用
 

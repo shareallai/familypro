@@ -7,7 +7,7 @@ description: "Compara precios Grok, cuota semanal compartida, cargos extra y mig
 summary: "Los usuarios actuales pueden mantener su plan. Compara la cuota compartida y el coste total, especialmente si dependes de modelos de terceros o de ventajas de Heavy."
 category: "Comparativas de suscripciones de IA"
 pubDate: "2026-10-15"
-updatedDate: 2026-10-15
+updatedDate: 2026-12-16
 author: "Mark"
 service: "Grok"
 tags: ["Grok", "xAI", "The X Subscription", "SuperGrok", "Cursor"]
@@ -15,9 +15,9 @@ relatedTranslationKeys: ["grok-plan-guide", "grok-build-guide"]
 draft: false
 ---
 
-**Los suscriptores actuales de SuperGrok y Heavy pueden mantener su plan por ahora.** Los nuevos clientes eligen Free, Plus, Premium, Super o Ultra. xAI anunció [The X Subscription](https://x.ai/news/x-subscription) el **12 de octubre de 2026**.
+**Los suscriptores actuales de SuperGrok y Heavy pueden mantener su plan por ahora.** Los nuevos clientes eligen Free, Plus, Premium, Super o Ultra. Entre los planes iniciales de pago, la diferencia entre Plus ($8/mes o $80/año) y Premium ($30/mes o $300/año) es de $22 al mes: Premium cuadruplica la cuota semanal y añade Grok Bot, aunque sus tareas consumen la misma cuota semanal que el chat de Grok. La sección 4 detalla qué cambia al unificar cuentas y la sección 5 cubre cobros y reembolsos.
 
-**Información comprobada: 2026-10-15. Precios de catálogo en dólares, orientativos y sin impuestos aplicables. Revisa precios locales, promociones y requisitos al pagar.** La opción de migración se está habilitando gradualmente.
+xAI anunció [The X Subscription](https://x.ai/news/x-subscription) el **12 de octubre de 2026**. **Precios de catálogo en dólares comprobados el 2026-12-03; reglas de migración comprobadas el 2026-10-15.** Los importes son **solo orientativos**, no incluyen impuestos aplicables y pueden variar según la región o promoción; revisa el pago en tu cuenta. La opción de migración se está habilitando gradualmente.
 
 ## 1. Qué reúne la suscripción
 
@@ -100,7 +100,9 @@ En un [hilo Heavy frente a Ultra](https://www.reddit.com/r/GrokAiDiscussion/comm
 
 ### 7.1 Nuevos clientes
 
-Free sirve para probar usos ocasionales; Plus, para IA ligera y herramientas de X sin Bot. Premium puede probarse mes a mes para Grok y programación habituales. Super tiene sentido si la cuota inferior se agota con frecuencia; Ultra requiere una carga sostenida que justifique $200/mes. Son recomendaciones editoriales, no garantías de tareas. Observa semanas normales antes de pagar anualmente.
+Empieza con Free para consultas puntuales o Plus si necesitas algo más de chat y herramientas de X sin Bot. Antes de subir de nivel por cargos extra recurrentes, revisa qué consumió el saldo: si tu factura de Plus incluye $25 en modelos de terceros dentro de Cursor, pagas $33 antes de impuestos; con el mismo uso en Premium pasarías a $55 porque esos modelos siguen cobrándose aparte.
+
+Si es el propio Grok quien agota tu cuota semanal, compara tus recargas habituales con la diferencia de $22 al mes. Premium también encaja si necesitas Grok Bot; Super tiene sentido si la cuota inferior se queda corta de forma constante y Ultra requiere una carga sostenida que justifique $200/mes. Revisa una semana intensa y otra tranquila antes de comprometerte con el pago anual.
 
 ### 7.2 De SuperGrok a Premium
 

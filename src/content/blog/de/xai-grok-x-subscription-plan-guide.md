@@ -7,7 +7,7 @@ description: "Vergleiche Groks neue Preise, Wochenkontingente und Wechselregeln 
 summary: "Bestehende Abos können bleiben. Entscheidend sind die Gesamtkosten, das gemeinsame Wochenkontingent und die tatsächlich benötigten Modelle."
 category: "KI-Abo-Vergleiche"
 pubDate: "2026-10-15"
-updatedDate: 2026-10-15
+updatedDate: 2026-12-16
 author: "Mark"
 service: "Grok"
 tags: ["Grok", "xAI", "The X Subscription", "SuperGrok", "Cursor"]
@@ -15,9 +15,9 @@ relatedTranslationKeys: ["grok-plan-guide", "grok-build-guide"]
 draft: false
 ---
 
-**Bestehende SuperGrok- und Heavy-Abos können derzeit weiterlaufen.** Neukunden wählen Free, Plus, Premium, Super oder Ultra. xAI hat [The X Subscription](https://x.ai/news/x-subscription) am **12. Oktober 2026** vorgestellt.
+**Bestehende SuperGrok- und Heavy-Abos können derzeit weiterlaufen.** Neukunden wählen Free, Plus, Premium, Super oder Ultra. Beim Einstieg liegt der Unterschied zwischen Plus ($8/Monat bzw. $80/Jahr) und Premium ($30/Monat bzw. $300/Jahr) bei $22 pro Monat: Premium bietet das vierfache Wochenkontingent sowie Grok Bot, dessen Aufgaben jedoch dasselbe Wochenkontingent wie Grok-Chats verbrauchen. Abschnitt 4 erklärt, was sich beim Zusammenlegen bestehender Konten ändert, und Abschnitt 5 behandelt Abrechnung und Erstattungen.
 
-**Geprüft am 2026-10-15. USD-Listenpreise dienen nur zur Orientierung, ohne anwendbare Steuern. Regionale Preise, Angebote und Berechtigung stehen im Checkout.** Die Wechselmöglichkeit wird schrittweise bereitgestellt.
+xAI hat [The X Subscription](https://x.ai/news/x-subscription) am **12. Oktober 2026** vorgestellt. **USD-Listenpreise aller Stufen geprüft am 2026-12-03; Wechselregeln geprüft am 2026-10-15.** Preise dienen **nur zur Orientierung**, verstehen sich ohne anwendbare Steuern und können je nach Region oder Angebot abweichen – maßgeblich ist der Checkout im Konto. Die Wechselmöglichkeit wird schrittweise bereitgestellt.
 
 ## 1. Was das gemeinsame Abo umfasst
 
@@ -100,7 +100,9 @@ Im [Vergleichsthread zu Heavy und Ultra](https://www.reddit.com/r/GrokAiDiscussi
 
 ### 7.1 Neukunden
 
-Für gelegentliche Nutzung reicht zunächst Free, für leichte KI-Nutzung mit X-Creator-Vorteilen Plus. Premium lässt sich für regelmäßige Grok- und Coding-Arbeit monatlich testen. Super ist bei wiederholt erschöpftem Kontingent sinnvoll; Ultra setzt anhaltende Arbeit voraus, die $200 monatlich rechtfertigt. Das sind redaktionelle Empfehlungen, keine garantierten Aufgabenzahlen. Jahreszahlung erst nach Beobachtung normaler Nutzungswochen wählen.
+Nutze Free für gelegentliche Fragen und Plus für leichte KI-Nutzung samt X-Creator-Vorteilen ohne Bot. Bevor du wegen wiederkehrender Zusatzkosten auf Premium wechselst, prüfe genau, wofür das Guthaben verbraucht wurde: Enthält deine Plus-Rechnung beispielsweise $25 für Drittanbieter-Modelle in Cursor, zahlst du $33 vor Steuern; mit denselben Aufrufen unter Premium wären es $55, da Drittanbieter-Modelle weiterhin separat abgerechnet werden.
+
+Erschöpft hingegen Grok selbst dein Wochenkontingent, vergleiche deine üblichen Nachbuchungen mit dem Aufpreis von $22 pro Monat. Premium lohnt sich zudem, wenn du Grok Bot benötigst; Super passt bei dauerhaft knappem Wochenkontingent, Ultra erst bei anhaltender Last, die $200/Monat rechtfertigt. Beobachte sowohl eine intensive als auch eine ruhige Woche, bevor du dich für die Jahreszahlung entscheidest.
 
 ### 7.2 Von SuperGrok zu Premium
 

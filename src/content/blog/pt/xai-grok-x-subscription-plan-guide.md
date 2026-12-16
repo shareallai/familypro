@@ -7,7 +7,7 @@ description: "Compare preços Grok, cota semanal, cobranças extras e migração
 summary: "É possível manter a assinatura anterior. Compare o custo total e a cota comum, especialmente se você depende de modelos de terceiros ou de benefícios específicos do Heavy."
 category: "Comparação de assinaturas de IA"
 pubDate: "2026-10-15"
-updatedDate: 2026-10-15
+updatedDate: 2026-12-16
 author: "Mark"
 service: "Grok"
 tags: ["Grok", "xAI", "The X Subscription", "SuperGrok", "Cursor"]
@@ -15,9 +15,9 @@ relatedTranslationKeys: ["grok-plan-guide", "grok-build-guide", "grok-build-comm
 draft: false
 ---
 
-**Assinantes atuais de SuperGrok e SuperGrok Heavy podem manter seus planos por enquanto.** Novos clientes escolhem Free, Plus, Premium, Super ou Ultra. A decisão de migrar depende das funções necessárias, da conta total e da cota exigida pelo trabalho.
+**Assinantes atuais de SuperGrok e SuperGrok Heavy podem manter seus planos por enquanto.** Novos clientes escolhem Free, Plus, Premium, Super ou Ultra. Entre os planos pagos de entrada, a diferença entre Plus (US$ 8/mês ou US$ 80/ano) e Premium (US$ 30/mês ou US$ 300/ano) é de US$ 22 por mês: o Premium quadruplica a cota semanal e libera o Grok Bot, cujas tarefas consomem a mesma cota semanal do chat do Grok. A seção 4 explica o que muda ao unificar contas e a seção 5 detalha cobranças e reembolsos.
 
-xAI [anunciou The X Subscription](https://x.ai/news/x-subscription) em **12 de outubro de 2026**. **Informações verificadas na versão de origem em 2026-10-15. Preços de tabela em dólares são uma referência, sem impostos aplicáveis. Confira valores locais, ofertas e elegibilidade no pagamento.** A opção de migração está sendo liberada gradualmente.
+xAI [anunciou The X Subscription](https://x.ai/news/x-subscription) em **12 de outubro de 2026**. **Preços de tabela em dólares verificados em 2026-12-03; regras de migração verificadas em 2026-10-15.** Os valores são **apenas referência**, sem impostos aplicáveis, e podem variar por região ou oferta; confira o checkout da sua conta. A opção de migração está sendo liberada gradualmente.
 
 ## 1. O que a assinatura reúne
 
@@ -102,7 +102,9 @@ Em um [tópico sobre Heavy e Ultra](https://www.reddit.com/r/GrokAiDiscussion/co
 
 ### 7.1 Novos clientes
 
-Comece com Free para uso ocasional ou Plus para IA leve e ferramentas de criação do X sem Bot. Premium pode ser um ponto de partida mensal para Grok e programação frequentes. Considere Super se a cota menor acaba repetidamente, e Ultra quando a carga contínua justifica US$ 200/mês. São recomendações editoriais, não garantias de quantidade de tarefas. Observe semanas normais antes de escolher o pagamento anual.
+Comece com Free para uso ocasional ou Plus se precisar de mais chat e ferramentas de criação do X sem Bot. Antes de subir de plano por cobranças extras recorrentes, veja o que consumiu os créditos: se a sua conta do Plus inclui US$ 25 em modelos de terceiros no Cursor, o total mensal é US$ 33 antes de impostos; com o mesmo uso no Premium, subiria para US$ 55 porque esses modelos continuam cobrados à parte.
+
+Se o próprio Grok esgotar sua cota semanal, compare as recargas habituais com a diferença de US$ 22 por mês. O Premium também faz sentido quando você precisa do Grok Bot; considere Super se a cota menor acabar com frequência e Ultra quando a carga contínua justificar US$ 200/mês. Observe tanto uma semana intensa quanto uma tranquila antes de escolher o pagamento anual.
 
 ### 7.2 De SuperGrok para Premium
 
