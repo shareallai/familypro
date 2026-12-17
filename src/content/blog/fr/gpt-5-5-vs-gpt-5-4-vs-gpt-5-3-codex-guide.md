@@ -7,7 +7,7 @@ description: "Mis à jour le 28 août 2026 : GPT-5.3 Codex, GPT-5.4 et GPT-5.5 c
 summary: Une méthode concrète pour répartir GPT-5.3 Codex, GPT-5.4 et GPT-5.5 selon la complexité des tâches, sans perdre la maîtrise des coûts.
 category: Comparatifs de modèles IA
 pubDate: 2026-04-29
-updatedDate: 2026-08-28
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -31,6 +31,8 @@ draft: false
 En 2026, OpenAI a enchaîné trois évolutions majeures de la famille GPT-5 en quelques semaines : GPT-5.3-Codex en février, GPT-5.4 en mars, puis GPT-5.5 le 23 avril (disponible en API dès le 24 avril). Pour les équipes produit et ingénierie, la question n’est plus l’accès au modèle, mais l’allocation pertinente selon le niveau de complexité.
 
 Ce billet s’adresse aux équipes qui utilisent ou évaluent encore GPT-5.3 Codex, GPT-5.4 ou GPT-5.5. Pour un nouveau projet, la famille GPT-5.6 actuelle doit entrer dans le même test. Les spécifications et tarifs ont été revérifiés dans la documentation officielle OpenAI le **2026-08-28** ; les prix restent indicatifs.
+
+> **Note de mise à jour (2026-12-16)** : Cet article reste une référence historique pour `GPT-5.3-Codex`, `GPT-5.4` et `GPT-5.5`. Pour de nouveaux projets, la gamme actuelle d’OpenAI repose sur **GPT-6.3 Astra**, **GPT-6.2 Sol**, **GPT-6.1 Terra** et **GPT-6 Luna** — consultez notre [guide à jour ChatGPT et API](/fr/blog/chatgpt-go-plus-pro-codex-api-guide/).
 
 ## 1. Positionnement des trois générations
 

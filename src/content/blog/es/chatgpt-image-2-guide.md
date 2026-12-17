@@ -7,7 +7,7 @@ description: "Verificado el 2026-04-22: acceso, límites, mejoras y prompts de C
 summary: "ChatGPT Images 2.0 ya está disponible. Esta guía aborda las decisiones que más importan: quién puede usarlo, cómo leer límites, qué cambió y cuándo elegir Nano Banana."
 category: Análisis de herramientas IA
 pubDate: 2026-04-22
-updatedDate: 2026-08-28
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -33,6 +33,8 @@ draft: false
 Las decisiones de uso suelen seguir la misma secuencia: quién tiene acceso, cómo interpretar límites, qué mejoró de verdad, cómo escribir prompts estables y cómo elegir frente a Nano Banana. Este artículo sigue ese orden.
 
 Las referencias de precio y límites se basan en información visible a **2026-04-22** y deben leerse **solo como orientación**. La referencia final siempre es tu propia interfaz de cuenta.
+
+> **Nota de actualización (2026-12-16)**: Desde septiembre de 2026, OpenAI lanzó **ChatGPT Images 2.5** (junto con variantes `GPT-Image-2.5/2.6` en la API), con generación más rápida, plantillas, Sketch y edición iterativa más consistente. Este artículo se conserva como referencia del lanzamiento Images 2.0; para planes y modelos vigentes de ChatGPT, consulta nuestra [guía de ChatGPT, Codex y API](/es/blog/chatgpt-go-plus-pro-codex-api-guide/).
 
 ## 1. Panorama de lanzamiento
 

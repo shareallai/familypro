@@ -7,7 +7,7 @@ description: Updated guide for installing OpenClaw on macOS, completing Codex OA
 summary: A practical setup walkthrough for developers who want a working OpenClaw + Codex workflow on Mac, with a clear verification checklist.
 category: AI Tooling
 pubDate: 2026-03-24
-updatedDate: 2026-08-28
+updatedDate: 2026-12-16
 author: Mark
 service: OpenClaw
 tags:
@@ -17,6 +17,7 @@ tags:
   - OAuth
   - AI Agent
 relatedTranslationKeys:
+  - google-ai-ultra-openclaw-setup-guide
   - codex-claude-cursor-instructions-guide
   - chatgpt-go-plus-pro-codex-api-guide
   - google-ai-plan-guide
@@ -25,7 +26,7 @@ draft: false
 
 OpenClaw is useful on macOS when your goal is repeatable agent workflows, not one-off prompts. It gives you a runtime layer that keeps model access, authentication, gateway state, and workspace behavior in one place.
 
-This rewrite is aligned with the currently published docs (checked on 2026-03-27). The focus is on the decisions that usually create setup friction: choosing the right provider lane, picking onboarding vs direct login, validating real model availability, and handling the OAuth/embeddings edge cases early.
+This guide is aligned with currently published docs (rechecked on **2026-12-16**). The focus is on the decisions that usually create setup friction: choosing the right provider lane, picking onboarding vs direct login, validating real model availability, and handling the OAuth/embeddings edge cases early.
 
 ## 1. Pick the right provider lane first
 
@@ -34,7 +35,7 @@ Before running commands, decide how you want to authenticate. Based on the [Open
 - `openai-codex/*` is for ChatGPT/Codex subscription OAuth.
 - `openai/*` is for OpenAI API-key-based access.
 
-If your plan is account-based sign-in, start with `openai-codex`. If your plan is API usage through `OPENAI_API_KEY`, use `openai`.
+If your plan is account-based sign-in, start with `openai-codex`. If your plan is API usage through `OPENAI_API_KEY`, use `openai`. Starting with OpenClaw `v2026.12.6+`, personal **Google AI Ultra** subscribers can also connect via `openclaw models auth login --provider google` during Google's third-party coding agent pilot (December 9, 2026 – January 9, 2027) using a separate monthly allowance; see our [Google AI plans guide](/en/blog/google-ai-plan-guide/) for eligibility details.
 
 ## 2. Run the shortest working install path on Mac
 
@@ -51,7 +52,7 @@ This tells you quickly whether the CLI is reachable, the local health checks pas
 
 Two preflight notes that matter in practice:
 
-- Current recommendation is Node 24, with Node 22.14+ as minimum support.
+- Current recommendation is **Node 24.16.0+** (or **Node 26.1.0+**).
 - If you want to install first and onboard later, use `--no-onboard`.
 
 ```bash

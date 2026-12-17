@@ -7,7 +7,7 @@ description: "2026-04-22時点の確認情報をもとに、ChatGPT Images 2.0�
 summary: "ChatGPT Images 2.0が正式公開。誰が使えるか、上限をどう読むか、何が改善したか、Nano Bananaとどう使い分けるかを実務目線でまとめています。"
 category: AIツール解説
 pubDate: 2026-04-22
-updatedDate: 2026-04-22
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -33,6 +33,8 @@ draft: false
 判断の軸もほぼ共通です。誰が使えるか、上限をどう読むか、何が強化されたか、安定して出すプロンプトの作り方、Nano Bananaとの使い分け。この順に整理すると意思決定が速くなります。
 
 価格や上限に関する情報は **2026-04-22** 時点の公開情報に基づく**参考値**です。最終的にはアカウント画面の表示を優先してください。
+
+> **2026-12-16 更新注記**：OpenAIは2026年9月以降、生成速度や一貫編集を強化しテンプレート・Sketch機能を備えた **ChatGPT Images 2.5**（およびAPI側の `GPT-Image-2.5/2.6`）へ進化させています。本記事はImages 2.0公開時点の記録として残しており、最新のChatGPTプランとモデル体系は [ChatGPT・Codex・API ガイド](/ja/blog/chatgpt-go-plus-pro-codex-api-guide/)をご確認ください。
 
 ## 1. リリース概要
 

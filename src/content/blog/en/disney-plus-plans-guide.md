@@ -3,11 +3,11 @@ locale: en
 translationKey: disney-plus-plans-china-guide
 title: "Disney+ Plans Compared: Price, 4K, Downloads, and Sharing"
 headline: "Disney+ plans compared: pricing, 4K, downloads, and Household limits"
-description: "Updated August 21, 2026: compare Disney+ plan prices, 4K, downloads, four-stream limits, regional availability, and Household sharing rules."
+description: "Updated December 16, 2026: compare Disney+ US prices, 4K, downloads, four-stream limits, regional availability, and Household sharing rules."
 summary: Disney+ has only two standalone US plans, but seven profiles, four simultaneous streams, and one Household are separate limits. This guide explains what to check before paying.
 category: Video Streaming Guides
 pubDate: 2026-08-14
-updatedDate: 2026-08-27
+updatedDate: 2026-12-16
 author: Mark
 service: Disney+
 tags:
@@ -25,7 +25,7 @@ draft: false
 
 Disney+ brings Disney, Pixar, Marvel, Star Wars, and National Geographic into one service, but the catalog is only part of the decision. Three separate limits matter: **up to seven profiles, up to four simultaneous Disney+ streams, and one Household associated with the account**.
 
-This guide reflects US information checked on **August 21, 2026**. Prices exclude applicable taxes and are **for reference only**. Plans, features, service regions, catalogs, subtitles, and audio tracks can change, so verify the official page for your subscription market before paying.
+This guide reflects US pricing checked on **December 16, 2026** (including Disney+'s Fall 2026 US rate increase). Prices exclude applicable taxes and are **for reference only**. Plans, features, service regions, catalogs, subtitles, and audio tracks can change, so verify the official page for your subscription market before paying.
 
 ## 1. Who Disney+ Suits Best
 
@@ -39,8 +39,8 @@ The US service currently offers an ad-supported plan and Premium. Both can provi
 
 | Plan | US price | On-demand ads | Video and audio | Simultaneous streams | Offline downloads |
 | --- | --- | --- | --- | --- | --- |
-| Disney+ (With Ads) | $11.99/month | Yes | Select content up to 4K UHD and HDR; audio up to 5.1 | Up to 4 devices for Disney+ content | None |
-| Disney+ Premium | $18.99/month or $189.99/year | Usually ad-free | Select content up to 4K UHD, HDR, and Dolby Atmos | Up to 4 devices for Disney+ content | Up to 10 supported mobile devices |
+| Disney+ (With Ads) | $12.49/month | Yes | Select content up to 4K UHD and HDR; audio up to 5.1 | Up to 4 devices for Disney+ content | None |
+| Disney+ Premium | $21.49/month or $214.99/year | Usually ad-free | Select content up to 4K UHD, HDR, and Dolby Atmos | Up to 4 devices for Disney+ content | Up to 10 supported mobile devices |
 
 Live and linear programming may still carry ads, and promotional content can appear in the service. Actual 4K, HDR, and Dolby Atmos playback depends on the title, device, display, audio equipment, and connection.
 

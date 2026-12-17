@@ -7,7 +7,7 @@ description: 截至 2026 年 8 月 28 日，本文依据 OpenAI 官方文档比�
 summary: 这三款模型仍适合做历史工作流评估，但已不是新项目的默认选择。本文比较它们的能力边界、API 成本与迁移条件。
 category: AI 模型对比
 pubDate: 2026-04-29
-updatedDate: 2026-08-28
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -18,6 +18,7 @@ tags:
   - ChatGPT
   - 模型选型
 relatedTranslationKeys:
+  - gpt-6-3-astra-gpt-6-2-sol-guide
   - chatgpt-go-plus-pro-codex-api-guide
   - codex-claude-cursor-instructions-guide
 topOffer:
@@ -31,6 +32,8 @@ draft: false
 如果你的 API、Codex 流程或评测集仍围绕 GPT-5.3-Codex、GPT-5.4、GPT-5.5，这三款模型的差异仍值得弄清；如果是新项目，则应同时评估 OpenAI 当前推荐的 GPT-5.6 系列。本文不把旧模型包装成最新选择，而是回答一个更具体的问题：已有工作流是否值得保留，以及迁移前应该比较哪些指标。
 
 下文依据 OpenAI 官方模型页比较定位、规格、价格和使用场景，信息核对日期为 **2026-08-28**。价格为 API 每 100 万 tokens 的美元标价，**仅供参考，实际以官方定价页、账单页及账号可用额度为准**。
+
+> **2026-12-16 迭代提示**：本文保留 `GPT-5.3-Codex`、`GPT-5.4` 与 `GPT-5.5` 的历史工作流对比记录。如果是新项目选型，OpenAI 现已迭代至 **GPT-6.3 Astra**、**GPT-6.2 Sol**、**GPT-6.1 Terra** 与 **GPT-6 Luna**，建议直接参考更新版 [GPT-6.3 Astra 与 6.2 Sol 选型指南](/zh/blog/gpt-6-3-astra-gpt-6-2-sol-guide/)。
 
 ## 1. 模型定位与发布时间：三次迭代各自解决什么问题
 

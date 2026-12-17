@@ -3,11 +3,11 @@ locale: de
 translationKey: duolingo-english-test-det-2026-guide
 title: "Duolingo English Test 2026: Kosten, Anerkennung und Visa-Grenzen"
 headline: "Duolingo English Test 2026: Ablauf, Kosten, Anerkennung, Visa"
-description: "Stand April 2026: Dieser Guide erklärt DET-Ablauf, Ergebniszeiten, Kosten, Hochschul-Anerkennung und Visa- bzw. Einwanderungsgrenzen vor der Bewerbung."
+description: "Stand Dezember 2026: DET-Ablauf, Ergebniszeiten, Kosten ($70/$118), Hochschul-Anerkennung und Visa-Grenzen vor der Bewerbung."
 summary: "Wenn Fristen nah sind und klassische Testtermine knapp werden, zeigt dir dieser Artikel, wann der Duolingo English Test reicht und wann du zusätzlich IELTS oder PTE einplanen solltest."
 category: Englischtests fürs Auslandsstudium
 pubDate: 2026-04-24
-updatedDate: 2026-04-24
+updatedDate: 2026-12-16
 author: Mark
 service: Duolingo
 tags:
@@ -47,7 +47,7 @@ Im Vergleich zu vielen 3-4-stündigen Präsenzprüfungen ist DET deutlich kompak
 3. **Schreib- und Sprechprobe (ca. 10 Minuten)**
    Diese Proben werden üblicherweise zusammen mit dem Score an Hochschulen übermittelt.
 
-## 3. Score, Gültigkeit und Kosten (Stand 2026-04)
+## 3. Score, Gültigkeit und Kosten (Stand 2026-12)
 
 - **Punkteskala:** 10-160 (inklusive Teilbereiche).
 - **Ergebniszeit:** regulär häufig um 48 Stunden; Faster Results kann die Wartezeit reduzieren.
@@ -55,7 +55,7 @@ Im Vergleich zu vielen 3-4-stündigen Präsenzprüfungen ist DET deutlich kompak
 - **Gültigkeit:** 2 Jahre.
 - **Score-Versand:** in der Regel ohne Zusatzgebühr pro Empfänger; Auswahl- und Nachsenderegeln können sich jedoch ändern.
 
-> Datenstand: 2026-04. Preise und Produktregeln können sich kurzfristig ändern. Vor dem Kauf gilt immer die aktuelle Konto- und Checkout-Anzeige.
+> Datenstand: 2026-12-16 ($70 Einzelticket / $118 Doppelpaket erneut geprüft). Preise und Produktregeln können sich kurzfristig ändern. Vor dem Kauf gilt immer die aktuelle Konto- und Checkout-Anzeige.
 
 ## 4. Warum sich viele für DET entscheiden
 

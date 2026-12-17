@@ -3,11 +3,11 @@ locale: zh
 translationKey: codex-claude-cursor-instructions-guide
 title: Codex、Claude、Cursor 指令文件扫盲：项目规则到底怎么放？
 headline: AGENTS.md、CLAUDE.md、.cursor/rules 到底是什么关系？
-description: 基于 2026 年 3 月 31 日官方文档，系统讲清 Codex、Claude Code、Cursor 的项目主指令、Rules、skills 和用户级配置该放哪里、何时加载、分别解决什么问题，以及哪些会默认生效。
+description: 截至 2026-12-16 复核官方文档，讲清 Codex、Claude Code、Cursor 的项目主指令、Rules、SKILL.md 和用户级配置该放哪里与何时加载。
 summary: 如果你总在 AGENTS.md、CLAUDE.md、.cursor/rules、skills 之间反复混淆，这篇文章会把三套机制的职责边界、加载方式和迁移思路一次讲透。
 category: AI 工具教程
 pubDate: 2026-03-25
-updatedDate: 2026-08-28
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -32,7 +32,7 @@ draft: false
 - 还是只有做某类任务时才该触发的专项 SOP。
 - 还是你个人机器上的用户级偏好。
 
-这篇文章基于 **2026 年 3 月 31 日** 可见的官方文档整理，只回答一个最实用的问题：**同样是给 AI Agent 定规矩，Codex、Claude Code、Cursor 分别应该把规范写在哪里，哪些会默认生效，哪些只是按需加载。**
+这篇文章基于官方文档整理（**2026-12-16 复核**），只回答一个最实用的问题：**同样是给 AI Agent 定规矩，Codex、Claude Code、Cursor 分别应该把规范写在哪里，哪些会默认生效，哪些只是按需加载。**
 
 ## 1. 先看结论
 
@@ -41,8 +41,8 @@ draft: false
 | 工具 | 项目主入口 | 专项流程 / skill | 用户级位置 | 最该记住的点 |
 | --- | --- | --- | --- | --- |
 | Codex | `AGENTS.md` | `.agents/skills/<skill>/SKILL.md` | `~/.codex/AGENTS.md` | `AGENTS.md` 是启动就读的主指令，skill 是按需加载 |
-| Claude Code | `CLAUDE.md` 或 `.claude/CLAUDE.md` | `.claude/skills/<skill>/SKILL.md`，旧的 `.claude/commands/*.md` 仍兼容 | `~/.claude/CLAUDE.md` | `CLAUDE.md` 是项目记忆入口，rules 和 skills 用来拆分或专项化 |
-| Cursor | `.cursor/rules/*.mdc`，也支持根目录 `AGENTS.md` 简化写法 | Skills / Agents / Plugins 是另外的能力层 | 主要是 Cursor Settings 里的 User Rules | Cursor 最原生的项目约束机制仍然是 Rules，`AGENTS.md` 更像简化入口 |
+| Claude Code | `CLAUDE.md` 或 `.claude/CLAUDE.md`（若无 `CLAUDE.md`，也会检查根目录 `AGENTS.md`） | `.claude/skills/<skill>/SKILL.md`，旧的 `.claude/commands/*.md` 仍兼容 | `~/.claude/CLAUDE.md` | `CLAUDE.md` 是项目记忆入口，rules 和 skills 用来拆分或专项化 |
+| Cursor | `.cursor/rules/*.mdc`，也支持根目录 `AGENTS.md` 简化写法 | `.cursor/skills/<skill>/SKILL.md` 或 `.agents/skills/`（按需加载） | 主要是 Cursor Settings 里的 User Rules | Cursor 最原生的项目约束机制仍然是 Rules，`AGENTS.md` 更像跨工具公共入口 |
 
 如果再压缩成四句话：
 

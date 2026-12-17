@@ -3,11 +3,11 @@ locale: en
 translationKey: duolingo-english-test-det-2026-guide
 title: "Duolingo English Test 2026 Guide: Cost, Schools, and Visa Limits"
 headline: "Duolingo English Test 2026: Costs, Acceptance, and Visa Boundaries"
-description: "Updated for April 2026, this guide covers DET format, score timing, fees, school acceptance checks, and visa limits to verify before applying."
+description: "Rechecked December 2026: DET format, score timing, $70/$118 fees, school acceptance checks, and visa limits to verify before applying."
 summary: "If your application deadline is close and testing options are limited, this guide helps you decide when the Duolingo English Test is enough and when you should add IELTS or PTE."
 category: Study Abroad English Tests
 pubDate: 2026-04-24
-updatedDate: 2026-04-24
+updatedDate: 2026-12-16
 author: Mark
 service: Duolingo
 tags:
@@ -47,7 +47,7 @@ Compared with a typical 3-4 hour test-center exam, DET is shorter and more compa
 3. **Writing and speaking samples (about 10 minutes)**
    These samples are usually shared with institutions along with your score report.
 
-## 3. Scores, validity, and fees (as of 2026-04)
+## 3. Scores, validity, and fees (rechecked 2026-12)
 
 - **Score range:** 10-160 (with subscores).
 - **Result timing:** standard processing is often around 48 hours; Faster Results can reduce wait time.
@@ -55,7 +55,7 @@ Compared with a typical 3-4 hour test-center exam, DET is shorter and more compa
 - **Validity:** 2 years.
 - **Score sending:** institutions are generally not charged per report, but per-session selection limits and delivery rules can change.
 
-> Data date: 2026-04. Pricing and operational rules may change. Treat all fee and turnaround figures as reference and confirm in your account before payment.
+> Data date: 2026-12-16 ($70 single / $118 two-test bundle rechecked). Pricing and operational rules may change. Treat all fee and turnaround figures as reference and confirm in your account before payment.
 
 ## 4. Why applicants choose DET
 

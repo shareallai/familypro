@@ -7,7 +7,7 @@ description: "Updated August 28, 2026: compare GPT-5.3 Codex, GPT-5.4, and GPT-5
 summary: A practical framework for developers and teams deciding when to use GPT-5.3 Codex, GPT-5.4, or GPT-5.5 in production work.
 category: AI Model Comparisons
 pubDate: 2026-04-29
-updatedDate: 2026-08-28
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -18,6 +18,7 @@ tags:
   - ChatGPT
   - model selection
 relatedTranslationKeys:
+  - gpt-6-3-astra-gpt-6-2-sol-guide
   - chatgpt-go-plus-pro-codex-api-guide
   - codex-claude-cursor-instructions-guide
 topOffer:
@@ -31,6 +32,8 @@ draft: false
 OpenAI shipped three major GPT-5 milestones in quick succession during 2026: GPT-5.3-Codex in February, GPT-5.4 in March, and GPT-5.5 on April 23 (with API availability on April 24). For most teams, the hard part is no longer access. The hard part is selecting the right model tier for delivery speed, reliability, and budget.
 
 This guide is for teams that still run or evaluate GPT-5.3 Codex, GPT-5.4, or GPT-5.5. For a new deployment, include the current GPT-5.6 family in the same evaluation. Specifications and prices were rechecked against official OpenAI documentation on **August 28, 2026**; prices are for reference only.
+
+> **2026-12-16 update note**: This article is kept as a historical reference for `GPT-5.3-Codex`, `GPT-5.4`, and `GPT-5.5` workloads. For new projects, OpenAI's lineup has moved to **GPT-6.3 Astra**, **GPT-6.2 Sol**, **GPT-6.1 Terra**, and **GPT-6 Luna**—see our [GPT-6.3 Astra vs GPT-6.2 Sol guide](/en/blog/gpt-6-3-astra-gpt-6-2-sol-guide/).
 
 ## 1. Release intent and positioning: what each generation was built to solve
 

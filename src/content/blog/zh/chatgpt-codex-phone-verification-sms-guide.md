@@ -3,11 +3,11 @@ locale: zh
 translationKey: chatgpt-codex-phone-verification-sms-guide
 title: ChatGPT Codex 登录手机号验证怎么过：泰国日本接码完整指南
 headline: Codex 登录触发手机号验证时，如何用泰国或日本号码接 OpenAI 短信验证码
-description: 面向中国用户，说明 ChatGPT 网页聊天不需要手机号，重点解决 Codex 登录触发的手机号验证：如何在 HeroSMS 或 5SIM 选择泰国、日本等可收短信国家，避开 WhatsApp 接码，并处理号码被拒、收不到码等问题。
+description: 面向中国用户，解决 Codex 登录触发的手机号验证：对比 HeroSMS 与 5SIM 选泰国、日本等短信国家，避开 WhatsApp 通道，处理收不到码问题。
 summary: 如果你在 Codex 登录或授权时卡在手机号验证，这篇文章会先厘清它和 ChatGPT 网页聊天的区别，再说明如何用 HeroSMS 与 5SIM 选择 SMS 国家、购买号码并接收验证码。
 category: AI 工具教程
 pubDate: 2026-05-08
-updatedDate: 2026-08-28
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:

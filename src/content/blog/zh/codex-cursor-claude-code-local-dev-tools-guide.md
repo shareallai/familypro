@@ -1,13 +1,13 @@
 ---
 locale: zh
 translationKey: codex-cursor-claude-code-local-dev-tools-guide
-title: Codex、Cursor、Claude Code：智能编程 Agent 本地开发工具与多语言技术栈配置指南
+title: Codex、Cursor 与 Claude Code 本地开发工具配置
 headline: AI Agent 编程，本地工具该怎么配？
-description: 面向 Mac 与 Windows 开发者，说明 Codex、Cursor、Claude Code 常用的本地工具配置：先装 rg、fd、jq、gh 等通用 CLI，再按 Python、JavaScript、Java、Go 项目选择版本管理、测试和构建命令，并在 Windows 上固定 PowerShell 或 WSL，减少路径与版本误判，提升本地构建和测试稳定性。
+description: 面向 Mac 与 Windows 开发者，梳理 Codex、Cursor、Claude Code 常用 CLI（rg、fd、jq、gh）及多语言版本与测试环境配置。
 summary: 按 Agent 真实会调用的命令来准备本地环境：搜索、解析配置、运行测试、构建项目，再分别处理 Mac、Windows、WSL 和多语言技术栈的差异。
 category: AI 工具教程
 pubDate: 2026-05-14
-updatedDate: 2026-05-14
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:

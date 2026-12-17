@@ -7,7 +7,7 @@ description: "Actualizado el 28 de agosto de 2026: compara GPT-5.3 Codex, GPT-5.
 summary: Una guía de decisión para equipos que necesitan combinar GPT-5.3 Codex, GPT-5.4 y GPT-5.5 sin perder control de coste ni calidad.
 category: Comparativas de modelos de IA
 pubDate: 2026-04-29
-updatedDate: 2026-08-28
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -31,6 +31,8 @@ draft: false
 OpenAI encadenó tres lanzamientos clave de la familia GPT-5 en poco más de dos meses: GPT-5.3-Codex en febrero, GPT-5.4 en marzo y GPT-5.5 el 23 de abril de 2026 (con disponibilidad en API desde el 24 de abril). Para la mayoría de equipos, el reto ya no es acceder al modelo, sino elegir bien según el tipo de trabajo.
 
 Este análisis está pensado para equipos que aún usan o evalúan GPT-5.3 Codex, GPT-5.4 o GPT-5.5. En proyectos nuevos conviene incluir la familia GPT-5.6 actual en la misma prueba. Las especificaciones y precios se revisaron en la documentación oficial de OpenAI el **2026-08-28**; los precios son solo orientativos.
+
+> **Nota de actualización (2026-12-16)**: Este artículo se mantiene como referencia histórica para `GPT-5.3-Codex`, `GPT-5.4` y `GPT-5.5`. Para proyectos nuevos, la gama de OpenAI ha pasado a **GPT-6.3 Astra**, **GPT-6.2 Sol**, **GPT-6.1 Terra** y **GPT-6 Luna**; consulta nuestra [guía actualizada de ChatGPT y API](/es/blog/chatgpt-go-plus-pro-codex-api-guide/).
 
 ## 1. Posicionamiento y contexto de lanzamiento
 

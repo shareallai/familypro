@@ -7,7 +7,7 @@ description: 了解 ChatGPT Images 2.5 的画质、精确编辑、模板与 Sket
 summary: ChatGPT Images 2.5 把更快生成、精确编辑、模板和手绘草图带进同一套工作流。本文从实际使用出发，讲清普通用户怎么上手、开发者如何选择 Flare 或 Sunburst，以及费用如何计算。
 category: AI 工具观察
 pubDate: 2026-09-09
-updatedDate: 2026-09-09
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -31,7 +31,7 @@ OpenAI 于 2026 年 9 月 8 日发布了 **ChatGPT Images 2.5**。新版本生�
 
 对普通用户来说，这些变化意味着制作海报、商品图或修改照片时，可以更直观地表达构图和局部修改要求。开发者则可以通过 API 使用 `gpt-image-2.5-flare` 和 `gpt-image-2.5-sunburst`，分别应对快速生成与精细编辑等不同需求。
 
-下面将从新能力、实际用法和价格三个方面展开。本文涉及的功能与 API 价格核对日期为 **2026-09-09**；价格和账户额度可能调整，相关信息仅供参考，请以 ChatGPT 套餐页及 OpenAI API 控制台的实时显示为准。
+下面将从新能力、实际用法和价格三个方面展开。本文涉及的功能与 API 价格核对日期为 **2026-09-09**（2026-12-16 复核确认：ChatGPT 生产端主力仍为 Images 2.5，API 侧陆续演进至 `GPT-Image-2.5/2.6` 变体，官方尚未正式发布“ChatGPT Images 3.0”）；价格和账户额度可能调整，相关信息仅供参考，请以 ChatGPT 套餐页及 OpenAI API 控制台的实时显示为准。
 
 <figure>
   <img

@@ -1,13 +1,13 @@
 ---
 locale: zh
 translationKey: chatgpt-image-2-guide
-title: ChatGPT Images 2.0：计划额度、功能升级与 Nano Banana 对比
+title: ChatGPT Images 2.0 指南：额度、升级与选型对比
 headline: ChatGPT Images 2.0 指南：计划差异、提示词与选型
-description: 基于 2026-04-22 官方信息与社区实测，本文集中解答 ChatGPT Images 2.0 的计划可用性、额度口径、功能升级、新特性、提示词方法、benchmark 结果，以及与 Nano Banana 2/Pro 的场景化对比；价格与额度信息仅供参考。
+description: 基于 2026-04-22 资料，梳理 ChatGPT Images 2.0 套餐额度、功能升级、提示词模板及与 Nano Banana 对比，附 Images 2.5 迭代入口。
 summary: ChatGPT Images 2.0 已面向 ChatGPT 用户发布。这篇从真实使用角度讲清谁能用、额度怎么理解、哪些能力明显升级、如何写提示词，以及和 Nano Banana 系列到底该怎么选。
 category: AI 工具观察
 pubDate: 2026-04-22
-updatedDate: 2026-09-09
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -18,6 +18,7 @@ tags:
   - AI 图像生成
   - 提示词
 relatedTranslationKeys:
+  - chatgpt-images-2-5-guide
   - chatgpt-go-plus-pro-codex-api-guide
   - codex-claude-cursor-instructions-guide
 topOffer:
@@ -33,6 +34,8 @@ draft: false
 用户最关心的问题通常集中在一条主线：谁能用、额度如何理解、能力具体提升在哪里、提示词如何写得更稳，以及与 Nano Banana 系列应如何选型。本文按这一顺序展开。
 
 涉及价格与额度的信息统一按 **2026-04-22** 的可查口径整理，**仅供参考**，请以账户页面实时显示为准。
+
+> **2026-12-16 迭代提示**：OpenAI 已于 2026 年 9 月推出 **ChatGPT Images 2.5**（并陆续在 API 侧演进 `GPT-Image-2.5/2.6`），新增模板、Sketch 草图、评论式局部修改与更快生成速度。若你正在评估最新图像能力与 API 价格，请直接阅读 [ChatGPT Images 2.5 完整指南](/zh/blog/chatgpt-images-2-5-guide/)。
 
 ## 1. 发布概况
 

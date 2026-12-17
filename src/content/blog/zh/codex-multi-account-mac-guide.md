@@ -3,11 +3,11 @@ locale: zh
 translationKey: codex-multi-account-mac-guide
 title: Mac 上 Codex 多账号管理指南：用轻量工具切换多个 ChatGPT 账号
 headline: Codex 不再支持多开后，如何在 Mac 上管理多个 ChatGPT 账号
-description: 截至 2026 年 8 月，Codex App 已无法通过 CODEX_HOME 稳定多开。本文介绍用 codex-auth 与 codex-bar 管理多个 ChatGPT 账号、查看额度并快速切换的方法，同时说明平台限制、认证风险，以及与主流方案的功能和资源占用差异。
+description: 截至 2026 年 8 月，Codex App 无法用 CODEX_HOME 稳定多开。本文介绍用 codex-auth 与 codex-bar 在 Mac 管理并切换多账号。
 summary: 过去用 CODEX_HOME 多开 Codex 的办法已经走不通了。好在多账号管理仍有轻量的替代方案，只是思路从“同时多开”变成了“保存账号，随用随切”。
 category: AI 工具教程
 pubDate: 2026-05-14
-updatedDate: 2026-08-28
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:

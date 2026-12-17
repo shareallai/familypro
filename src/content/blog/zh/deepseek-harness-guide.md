@@ -1,13 +1,13 @@
 ---
 locale: zh
 translationKey: deepseek-harness-guide
-title: DeepSeek Harness 入门指南：插件化 Agent 的安装、适用场景和安全风险说明
+title: DeepSeek Harness 入门：安装、场景与安全风险
 headline: DeepSeek Harness 是什么？先弄清它适不适合你的开发工作流
-description: DeepSeek Harness 是一套仍在快速迭代的开源 Agent Harness。本文基于 2026 年 8 月 21 日官方资料，说明插件化架构、Web UI 的最短上手流程、适用边界，以及处理代码和会话数据前应注意的权限与隐私问题。
+description: 基于 2026-12-16 复核的官方资料，介绍开源插件化 Agent 运行时 DeepSeek Harness 的架构、Web UI 上手流程、适用边界与权限安全。
 summary: 它不是另一个聊天机器人，而是一套用插件拼装 Agent 运行时的开发者工具。想试用前，先了解它能替换什么、会接触哪些数据，以及为什么不宜直接拿来跑重要生产任务。
 category: AI 工具教程
 pubDate: 2026-08-21
-updatedDate: 2026-08-21
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -25,7 +25,7 @@ draft: false
 
 如果你已经用过带终端、文件编辑和网页检索能力的编码 Agent，DeepSeek Harness（命令名 `dsh`）可以把这些能力拆开重组：模型、工具、技能、会话、沙箱、存储、调度和 Web UI 都是插件。它面向的是想研究或定制 Agent 运行方式的开发者，而不是一个安装后就无需配置的成品 IDE。
 
-本文按 **2026-08-21** 可见的官方资料重写。最重要的前提是：DeepSeek Harness 仍处于开发者预览阶段，官方明确提示核心插件和 API 会快速迭代，可能发生不兼容变更。先在隔离的测试项目里使用，比直接接入重要仓库更合适。
+本文按官方资料整理（**2026-12-16 复核**：目前已迭代至 `v0.3.x`，新增桌面端支持与动态运行时配置，但核心架构与 `npx @deepseek-ai/dsh web` 启动方式及四大运行模式保持一致）。最重要的前提是：DeepSeek Harness 仍处于快速演进阶段，核心插件和 API 可能发生不兼容变更。先在隔离的测试项目里使用，比直接接入重要仓库更合适。
 
 ## 1. DeepSeek Harness 解决的是什么问题？
 

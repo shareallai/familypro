@@ -3,11 +3,11 @@ locale: en
 translationKey: codex-claude-cursor-instructions-guide
 title: "Codex vs Claude Code vs Cursor: Where Project Rules Actually Go"
 headline: AGENTS.md, CLAUDE.md, and Cursor Rules, explained
-description: Official docs checked March 31, 2026. This guide explains where Codex, Claude Code, and Cursor expect project rules, skills, and user-level config.
+description: Official docs rechecked December 16, 2026. Learn where Codex, Claude Code, and Cursor expect project rules, SKILL.md workflows, and user config.
 summary: If you keep mixing up AGENTS.md, CLAUDE.md, .cursor/rules, and skills, this guide clarifies what each layer does, when it loads, and how to map one workflow across all three tools.
 category: AI Tooling
 pubDate: 2026-03-25
-updatedDate: 2026-08-28
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -32,7 +32,7 @@ The first thing to separate is not the filename. It is the **layer**:
 - Is this a task-specific SOP that should only load when relevant?
 - Or is it a user-level preference that belongs on one machine, not in the repo?
 
-This article is based on the official docs visible on **March 31, 2026**. The goal is simple: explain where Codex, Claude Code, and Cursor expect project-level instructions, how skills fit in, what loads by default, and what only loads on demand.
+This article is based on official documentation (**rechecked December 16, 2026**). The goal is simple: explain where Codex, Claude Code, and Cursor expect project-level instructions, how `SKILL.md` fits in, what loads by default, and what only loads on demand.
 
 ## 1. Start with the short version
 
@@ -41,8 +41,8 @@ If you only want one table, make it this one:
 | Tool | Main project entry point | Task-specific workflow / skill | User-level location | The one thing to remember |
 | --- | --- | --- | --- | --- |
 | Codex | `AGENTS.md` | `.agents/skills/<skill>/SKILL.md` | `~/.codex/AGENTS.md` | `AGENTS.md` is the default project instruction file; skills are loaded progressively |
-| Claude Code | `CLAUDE.md` or `.claude/CLAUDE.md` | `.claude/skills/<skill>/SKILL.md`; older `.claude/commands/*.md` still work | `~/.claude/CLAUDE.md` | `CLAUDE.md` is the main project memory entry point; rules and skills split work by scope |
-| Cursor | `.cursor/rules/*.mdc`; root `AGENTS.md` is also supported as a simpler option | Skills / Agents / Plugins are separate capability layers | Mostly User Rules in Cursor settings | Rules are still Cursor's native project constraint system; `AGENTS.md` is more of a lightweight shortcut |
+| Claude Code | `CLAUDE.md` or `.claude/CLAUDE.md` (falls back to root `AGENTS.md` if absent) | `.claude/skills/<skill>/SKILL.md`; older `.claude/commands/*.md` still work | `~/.claude/CLAUDE.md` | `CLAUDE.md` is the main project memory entry point; rules and skills split work by scope |
+| Cursor | `.cursor/rules/*.mdc`; root `AGENTS.md` is also supported as a simpler option | `.cursor/skills/<skill>/SKILL.md` or `.agents/skills/` (loaded on demand) | Mostly User Rules in Cursor settings | Rules are still Cursor's native project constraint system; `AGENTS.md` works well as a shared cross-tool hub |
 
 If you compress it into four bullets:
 

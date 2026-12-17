@@ -7,7 +7,7 @@ description: "Stand 2026-04-22: ChatGPT Images 2.0 nach Tarifzugang, Limits, Fun
 summary: "ChatGPT Images 2.0 ist verfügbar. Der Leitfaden zeigt praxisnah, wer es nutzen kann, wie Limits zu lesen sind, was sich verbessert hat und wann Nano Banana sinnvoller ist."
 category: KI-Tool-Analyse
 pubDate: 2026-04-22
-updatedDate: 2026-08-28
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -33,6 +33,8 @@ draft: false
 Die relevanten Entscheidungen folgen meist derselben Reihenfolge: Wer hat Zugriff, wie sind Limits zu interpretieren, was wurde konkret besser, wie schreibt man robustere Prompts und wann ist Nano Banana die bessere Wahl. Entsprechend ist der Artikel aufgebaut.
 
 Alle Preis- und Limitangaben basieren auf öffentlich sichtbaren Informationen vom **2026-04-22** und sind **nur als Orientierung** zu verstehen. Verbindlich ist die Anzeige in deinem Account.
+
+> **Hinweis (2026-12-16)**: Seit September 2026 hat OpenAI **ChatGPT Images 2.5** (sowie neuere API-Varianten `GPT-Image-2.5/2.6`) mit schnellerer Generierung, Vorlagen, Sketch-Eingaben und präziseren lokalen Bearbeitungen ausgerollt. Dieser Artikel bleibt als Referenz für das ursprüngliche Images-2.0-Release erhalten; für aktuelle ChatGPT-Tarife und Modelle siehe den [ChatGPT- und API-Leitfaden](/de/blog/chatgpt-go-plus-pro-codex-api-guide/).
 
 ## 1. Veröffentlichungsüberblick
 

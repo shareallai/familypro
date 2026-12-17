@@ -7,7 +7,7 @@ description: 面向开发者的 OpenClaw for Mac 最新实操，覆盖安装脚�
 summary: 一篇可直接照做的 macOS 安装与接入指南，重点是先跑通 OpenClaw + Codex，再用最少命令验证环境真的可用。
 category: AI 工具教程
 pubDate: 2026-03-24
-updatedDate: 2026-08-28
+updatedDate: 2026-12-16
 author: Mark
 service: OpenClaw
 tags:
@@ -17,6 +17,7 @@ tags:
   - AI Agent
   - OAuth
 relatedTranslationKeys:
+  - google-ai-ultra-openclaw-setup-guide
   - codex-claude-cursor-instructions-guide
   - chatgpt-go-plus-pro-codex-api-guide
   - google-ai-plan-guide
@@ -25,7 +26,7 @@ draft: false
 
 如果你的目标是把 AI Agent 真正用进日常开发，而不是只停在聊天窗口，OpenClaw 在 macOS 上是一个很实用的起点。它把模型调用、认证、Gateway 和工作区配置放在同一条运行链路里，后续做自动化时会更稳。
 
-这篇文章按当前公开文档重写（核对日期：2026-03-27）。重点不是堆更多命令，而是把最容易踩坑的决策讲清楚：你该选哪条登录路径、怎样确认配置真的生效、哪些问题不能靠 Codex OAuth 一次性解决。
+这篇文章按当前公开文档核对更新（核对日期：**2026-12-16**）。重点不是堆更多命令，而是把最容易踩坑的决策讲清楚：你该选哪条登录路径、怎样确认配置真的生效、哪些问题不能靠 Codex OAuth 一次性解决。
 
 ## 1. 先定接入路线：`openai-codex` 还是 `openai`
 
@@ -34,7 +35,7 @@ draft: false
 - `openai-codex/*`：面向 ChatGPT / Codex 订阅 OAuth。
 - `openai/*`：面向 OpenAI API Key。
 
-如果你准备直接用 ChatGPT 账号授权，就选 `openai-codex`。如果你要走 API Key 计费，才是 `openai` 这条线。
+如果你准备直接用 ChatGPT 账号授权，就选 `openai-codex`。如果你要走 API Key 计费，才是 `openai` 这条线。此外，自 OpenClaw `v2026.12.6+` 起，持有个人 **Google AI Ultra** 订阅的用户也可在 2026-12-09 至 2027-01-09 试点期间通过 `openclaw models auth login --provider google` 官方接入 Gemini 4 独立月度额度（资格与规则详见 [Google AI 套餐对比指南](/zh/blog/google-ai-plan-guide/)）。
 
 ## 2. 在 Mac 上先跑最短可用安装路径
 
@@ -51,7 +52,7 @@ openclaw gateway status
 
 安装前你还要知道两点：
 
-- 当前推荐 Node 24，兼容下限是 Node 22.14+。
+- 当前建议使用 **Node 24.16.0+**（或 **Node 26.1.0+**，老环境至少确认满足 CLI 最低版本要求）。
 - 想安装但不立刻进入 onboarding，可以用 `--no-onboard`。
 
 ```bash

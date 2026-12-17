@@ -3,11 +3,11 @@ locale: zh
 translationKey: disney-plus-plans-china-guide
 title: Disney+ 套餐怎么选？价格、4K、下载与共享指南
 headline: Disney+ 套餐指南：价格、4K、下载与 Household 限制
-description: 基于 2026-08-21 美国区官方信息，对比 Disney+ 含广告与 Premium 套餐，并说明 4 路并发、Household、地区差异和共享账号风险。
+description: 基于 2026-12-16 美国区官方信息，对比 Disney+ 含广告与 Premium 套餐最新价格，并说明 4 路并发、Household、地区差异和共享账号风险。
 summary: Disney+ 的两档套餐并不难选，难点在于 7 个 Profile、4 路并发和 Household 是三件不同的事。本文帮你在付款前理清价格、地区与共享限制。
 category: 影视流媒体指南
 pubDate: 2026-08-14
-updatedDate: 2026-08-27
+updatedDate: 2026-12-16
 author: Mark
 service: Disney+
 tags:
@@ -25,7 +25,7 @@ draft: false
 
 Disney+ 把迪士尼、皮克斯、漫威、星球大战和国家地理集中在一个平台里，但付款前最容易忽略的，并不是片单，而是三个不同概念：**一个账号最多 7 个 Profile、Disney+ 内容最多 4 路同时播放、账号原则上只供同一 Household 使用**。
 
-本文按 **2026-08-21** 可查到的美国区官方信息整理。价格、功能、服务地区、片库和字幕可能调整，文中金额不含税，**仅供参考**；最终以实际订阅地区的官方页面为准。
+本文按 **2026-12-16** 可查到的美国区官方信息整理（含 2026 年秋季调价后的最新标准）。价格、功能、服务地区、片库和字幕可能调整，文中金额不含税，**仅供参考**；最终以实际订阅地区的官方页面为准。
 
 ## 1. Disney+ 适合哪些观众
 
@@ -39,8 +39,8 @@ Disney+ 的核心内容来自 Disney、Pixar、Marvel、Star Wars 和 National G
 
 | 套餐 | 美国区价格 | 点播广告 | 画质与音频 | 同时播放 | 离线下载 |
 | --- | --- | --- | --- | --- | --- |
-| Disney+（With Ads） | $11.99/月 | 有 | 部分内容最高 4K UHD、HDR，最高 5.1 音频 | Disney+ 内容最多 4 台设备 | 不提供 |
-| Disney+ Premium | $18.99/月或 $189.99/年 | 通常无广告 | 部分内容最高 4K UHD、HDR、Dolby Atmos | Disney+ 内容最多 4 台设备 | 最多 10 台支持的移动设备 |
+| Disney+（With Ads） | $12.49/月 | 有 | 部分内容最高 4K UHD、HDR，最高 5.1 音频 | Disney+ 内容最多 4 台设备 | 不提供 |
+| Disney+ Premium | $21.49/月或 $214.99/年 | 通常无广告 | 部分内容最高 4K UHD、HDR、Dolby Atmos | Disney+ 内容最多 4 台设备 | 最多 10 台支持的移动设备 |
 
 直播、线性频道和站内推广仍可能带有广告。4K、HDR 和 Dolby Atmos 是否生效，还取决于节目、设备、显示器、音响与网络条件。
 

@@ -7,7 +7,7 @@ description: "2026年8月28日更新。GPT-5.3 Codex、GPT-5.4、GPT-5.5の性�
 summary: 開発チームと業務チームの両方を想定し、GPT-5.3 Codex、GPT-5.4、GPT-5.5をタスク難易度別に使い分けるための判断フレームを提示します。
 category: AIモデル比較
 pubDate: 2026-04-29
-updatedDate: 2026-08-28
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -31,6 +31,8 @@ draft: false
 2026年の春、OpenAIはGPT-5系を短期間で大きく更新しました。2月にGPT-5.3-Codex、3月にGPT-5.4、4月23日にGPT-5.5（API提供は4月24日）という流れです。多くの現場では「使えるかどうか」よりも、「どのモデルをどの業務に割り当てると最も効率が高いか」が判断の中心になっています。
 
 本記事は、GPT-5.3 Codex、GPT-5.4、GPT-5.5を現在も利用・評価しているチーム向けです。新規導入では、現行のGPT-5.6系も同じ評価に加えてください。仕様と価格はOpenAI公式ドキュメントで **2026-08-28** に再確認しました。価格情報は参考値です。
+
+> **2026-12-16 更新注記**：本記事は `GPT-5.3-Codex`、`GPT-5.4`、`GPT-5.5` の比較記録として残しています。新規案件では **GPT-6.3 Astra**、**GPT-6.2 Sol**、**GPT-6.1 Terra**、**GPT-6 Luna** が現行主力となっているため、最新の [ChatGPT・Codex・API ガイド](/ja/blog/chatgpt-go-plus-pro-codex-api-guide/)をご確認ください。
 
 ## 1. リリース意図とモデルの役割
 

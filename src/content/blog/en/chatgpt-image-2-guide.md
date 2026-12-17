@@ -7,7 +7,7 @@ description: "Verified as of 2026-04-22: compare ChatGPT Images 2.0 access, limi
 summary: "ChatGPT Images 2.0 is now available to ChatGPT users. This guide focuses on real decision points: who can use it, how limits work, what improved, and when Nano Banana is a better fit."
 category: AI Tool Insights
 pubDate: 2026-04-22
-updatedDate: 2026-08-28
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -18,6 +18,7 @@ tags:
   - Image Generation
   - Prompting
 relatedTranslationKeys:
+  - chatgpt-images-2-5-guide
   - chatgpt-go-plus-pro-codex-api-guide
   - codex-claude-cursor-instructions-guide
 topOffer:
@@ -33,6 +34,8 @@ draft: false
 Most decisions around this release follow one consistent set of questions: who gets access, how to interpret limits, what materially improved, how to prompt with stability, and how to choose against Nano Banana. This guide follows that order.
 
 All price and quota references are aligned to publicly visible information as of **2026-04-22** and are **for reference only**. Your account UI remains the final source of truth.
+
+> **2026-12-16 update note**: OpenAI has since shipped **ChatGPT Images 2.5** (alongside `GPT-Image-2.5/2.6` API variants) with faster generation, templates, Sketch input, and more consistent multi-turn editing. This article remains as a reference for the original Images 2.0 release; see our [ChatGPT Images 2.5 guide](/en/blog/chatgpt-images-2-5-guide/) for the latest features and API pricing.
 
 ## 1. Release Overview
 

@@ -3,11 +3,11 @@ locale: zh
 translationKey: chatgpt-dot-guide
 title: ChatGPT Dot 是什么？普通聊天区别、适用套餐与额度计算详解
 headline: ChatGPT Dot 是什么，怎么工作，又占用谁的额度？
-description: ChatGPT Dot 能在对话之外持续跟进工作。本文依据官方资料解释它与普通聊天的区别、可用套餐和地区限制、云端运行与记忆原理，并说明哪些操作消耗 Codex 与 ChatGPT Work 额度，帮助你判断是否适合使用。
+description: 依据官方资料解析 ChatGPT Dot 与普通聊天的区别、适用套餐和地区限制、云端运行与记忆原理，以及 Codex 与 Work 额度计算规则。
 summary: Dot 可以持续跟进一项工作，也能把具体任务交给 Work 或 Codex。能否使用要看套餐、地区与开放进度；额度则要区分与 Dot 对话和它实际执行的任务。
 category: AI 工具指南
 pubDate: 2026-10-13
-updatedDate: 2026-10-13
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -18,6 +18,7 @@ tags:
   - AI Agent
 relatedTranslationKeys:
   - chatgpt-go-plus-pro-codex-api-guide
+  - gpt-6-3-astra-gpt-6-2-sol-guide
   - gpt-6-astra-guide
 draft: false
 ---
@@ -26,11 +27,11 @@ draft: false
 
 使用前最需要分清的是：**与 Dot 对话不计入 ChatGPT 用量限制；它启动或管理的 Work、Codex 任务，仍计入对应产品用量。**“聊天不占额度”不能理解成“交给它的所有工作都免费无限运行”。这项区分来自 [OpenAI 的 Dot 介绍](https://learn.chatgpt.com/docs/dots)。
 
-本文的功能、套餐与用量规则核对日期为 **2026-10-13**。文中的额度费率仅供参考，实际以账号用量页面、工作区协议与官方最新规则为准。
+本文的功能、套餐与用量规则核对日期为 **2026-12-16**。文中的额度费率仅供参考，实际以账号用量页面、工作区协议与官方最新规则为准。
 
 ## 1. ChatGPT Dot 与普通 GPT 有什么不同
 
-日常说的“普通 GPT”，通常是指打开 ChatGPT 提问、得到回答的聊天方式。GPT 是模型名称中的一部分，Dot 则是一种持续工作的代理体验，两者不在同一个层级。官方说明 Dot 由 **GPT-6 Astra** 驱动，但它的用途不只是换一个模型回答问题。
+日常说的“普通 GPT”，通常是指打开 ChatGPT 提问、得到回答的聊天方式。GPT 是模型名称中的一部分，Dot 则是一种持续工作的代理体验，两者不在同一个层级。Dot 最初由初版 GPT-6 Astra 驱动，随着 OpenAI 在 2026 年 12 月推出 **GPT-6.3 Astra**，Work/Dot 生态也已同步演进至新一代旗舰模型，但它的核心定位始终不只是“换一个模型回答问题”。
 
 | 使用方式 | 适合交给它的事情 |
 | --- | --- |
@@ -53,7 +54,7 @@ draft: false
 | Business Premium | 全球逐步开放 |
 | Enterprise | 全球逐步开放；默认关闭，需要工作区管理员启用 |
 
-Free、Go、Plus、标准 Business 和 Edu 没有列入这份 Dot 资格清单，不能仅凭这些套餐可以使用 Work 或 Codex，就推断它们也支持 Dot。
+Free 与 Go 目前不在 Dot 资格清单内；Plus 用户正处于逐步开放阶段，实际是否可见仍取决于账号分批推送进度，不能仅凭 Plus 可以使用 Work 或 Codex 就认定立即拥有 Dot 入口。
 
 **符合套餐条件仍可能暂时看不到入口。** Dot 正在分批开放，个人用户还要满足相应年龄与地区条件；企业用户要看管理员设置。若你是为了 Dot 而考虑升级，建议先确认自己账号的入口与资格，避免只看套餐名称就购买。
 
@@ -94,7 +95,7 @@ Dot 也能创建 Work 或 Codex 任务，并继续已存在的本地 Codex 任�
 | Dot 启动或管理 Codex 任务 | 按 Codex 的用量规则计算 |
 | Dot 的 deeper work（更深入的工作） | 套餐包含相应用量 allowance；具体数量看账号当前限制 |
 
-官方还说明，发布后的首月有扩展限制，但没有在 [Dot 介绍页](https://learn.chatgpt.com/docs/dots)给出可套用到所有套餐的固定次数、统一重置周期，或所有后台操作的扣量明细。因此不能据此承诺“每天无限次”或自行编出 Dot 专属额度表。
+[Dot 介绍页](https://learn.chatgpt.com/docs/dots)并未给出可套用到所有套餐的固定次数、统一重置周期，或所有后台操作的扣量明细。因此不能据此承诺“每天无限次”或自行编出 Dot 专属额度表。
 
 另一个容易混淆的地方是：**Work 与 Codex 共享用量。** [官方用量与价格页](https://learn.chatgpt.com/docs/pricing)说明，ChatGPT 内的 Work 使用与 Codex 相同的定价、credits 和用量限制。所以 Dot 即使把调研任务交给 Work，也可能减少你之后能用于 Codex 的共享额度；不是只有写代码才会影响它。
 
@@ -110,7 +111,7 @@ credits = 非缓存输入 tokens ÷ 1,000,000 × 输入费率
         + 输出 tokens ÷ 1,000,000 × 输出费率
 ```
 
-截至 2026-10-13，Standard 速度下 GPT-6 Astra 的这三项费率分别为 **250、25、1,250 credits / 百万 tokens**。假设某个适用该费率的任务累计产生 10,000 非缓存输入 tokens 和 2,000 输出 tokens，没有缓存输入，则基础模型消耗为 `0.01 × 250 + 0.002 × 1,250 = 5 credits`。[官方 credits 费率](https://learn.chatgpt.com/docs/pricing)
+截至 **2026-12-16**，随着新旗舰 **GPT-6.3 Astra** 降价 20%，其 Standard 速度下的基础费率已下调至 **200 credits / 百万输入 tokens**、**1,000 credits / 百万输出 tokens**（初版 GPT-6 Astra 曾为 250 / 1,250；缓存输入另有更低折扣）。假设某个适用 GPT-6.3 Astra 费率的任务累计产生 10,000 非缓存输入 tokens 和 2,000 输出 tokens，没有缓存输入，则基础模型消耗为 `0.01 × 200 + 0.002 × 1,000 = 4 credits`。[官方 credits 费率](https://learn.chatgpt.com/docs/pricing)
 
 这个例子只解释指定条件下的 credits 算法，**不能拿来计算与 Dot 对话的收费，也不能反推订阅包含多少次 Dot 任务**。订阅内额度与购买的 credits 还可能采用不同速度倍率；官方也提醒，credits 单价本身不能确定订阅内用量。实际剩余额度与重置时间应以账号的 usage dashboard 为准。[用量页面说明](https://learn.chatgpt.com/docs/pricing)
 

@@ -3,11 +3,11 @@ locale: es
 translationKey: duolingo-english-test-det-2026-guide
 title: "Duolingo English Test 2026: costo, admisión y límites de visa"
 headline: "Duolingo English Test 2026: costos, aceptación y límites migratorios"
-description: "Actualizada en abril de 2026: formato, resultados, costos, verificación universitaria y límites de visa del Duolingo English Test."
+description: "Revisada en diciembre de 2026: formato, resultados, costos ($70/$118), verificación universitaria y límites de visa del Duolingo English Test."
 summary: "Si tienes poco tiempo para aplicar y pocas fechas de examen, aquí verás cuándo el Duolingo English Test puede bastar y cuándo conviene combinarlo con IELTS o PTE."
 category: Exámenes de inglés para estudiar fuera
 pubDate: 2026-04-24
-updatedDate: 2026-08-28
+updatedDate: 2026-12-16
 author: Mark
 service: Duolingo
 tags:
@@ -47,7 +47,7 @@ Frente a exámenes de 3-4 horas en centro, DET es más corto.
 3. **Muestras de escritura y speaking (aprox. 10 minutos)**
    Estas muestras suelen enviarse junto con el reporte de puntuación.
 
-## 3. Puntaje, vigencia y costo (corte 2026-04)
+## 3. Puntaje, vigencia y costo (revisado 2026-12)
 
 - **Rango de puntaje:** 10-160 (con subpuntuaciones).
 - **Tiempo de entrega:** normalmente alrededor de 48 horas; Faster Results puede acortar la espera.
@@ -55,7 +55,7 @@ Frente a exámenes de 3-4 horas en centro, DET es más corto.
 - **Vigencia:** 2 años.
 - **Envío de resultados:** en general no se cobra por institución, pero los límites por envío y reglas de entrega pueden cambiar.
 
-> Fecha de datos: 2026-04. Precios y reglas operativas pueden variar. Antes de pagar, confirma siempre en tu panel y checkout actual.
+> Fecha de datos: 2026-12-16 ($70 examen individual / $118 paquete de dos verificados). Precios y reglas operativas pueden variar. Antes de pagar, confirma siempre en tu panel y checkout actual.
 
 ## 4. Por qué muchos postulantes eligen DET
 

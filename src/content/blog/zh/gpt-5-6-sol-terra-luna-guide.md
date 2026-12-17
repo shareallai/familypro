@@ -7,7 +7,7 @@ description: 截至 2026 年 8 月 28 日，本文依据 OpenAI 官方文档比�
 summary: Sol 负责高难度专业任务，Terra 平衡能力与成本，Luna 面向高吞吐低成本请求。本文用任务风险、成功率和总成本帮你选，而不是只看单次 token 价格。
 category: AI 模型对比
 pubDate: 2026-07-10
-updatedDate: 2026-08-28
+updatedDate: 2026-12-16
 author: Mark
 service: General
 tags:
@@ -18,6 +18,7 @@ tags:
   - AI 编程
   - 模型选型
 relatedTranslationKeys:
+  - gpt-6-3-astra-gpt-6-2-sol-guide
   - gpt-5-5-vs-gpt-5-4-vs-gpt-5-3-codex-guide
   - chatgpt-go-plus-pro-codex-api-guide
 topOffer:
@@ -31,6 +32,8 @@ draft: false
 OpenAI 把 GPT-5.6 分成三个 API 模型：`gpt-5.6-sol`、`gpt-5.6-terra` 和 `gpt-5.6-luna`。三者都提供 1,050,000 token 上下文窗口和 128,000 token 最大输出，但定位、价格与适合承担的风险不同。
 
 如果你只想快速做决定，可以先按任务失败代价分流：复杂工程、专业研究和长链路 agent 从 Sol 开始；大多数日常开发与知识工作先试 Terra；摘要、分类、抽取等易校验的批量请求用 Luna。文中规格与价格核对日期为 **2026-08-28**，价格均为 OpenAI API 每 100 万 tokens 的美元标价，**仅供参考，实际以官方定价页、账单页及账号可用额度为准**。
+
+> **2026-12-16 迭代提示**：本文保留 `GPT-5.6`（Sol `$4/$20`、Terra `$2/$12`、Luna `$0.20/$1.20`）的对比记录。如果你的新项目正在评估 OpenAI 2026 年底的新一代主力模型 **GPT-6.3 Astra**（`$8/$40`）、**GPT-6.2 Sol**（`$2/$10`，单价仅为 GPT-5.6 Sol 的一半）、**GPT-6.1 Terra** 与 **GPT-6 Luna**，请直接阅读更新版 [GPT-6.3 Astra 与 6.2 Sol 选型指南](/zh/blog/gpt-6-3-astra-gpt-6-2-sol-guide/)。
 
 ## 1. 三档模型的区别不在上下文，而在能力与成本
 
